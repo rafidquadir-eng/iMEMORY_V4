@@ -1,0 +1,90 @@
+{
+  "wp": "WP05",
+  "status": "partial",
+  "source_revision": "f072f2843f8a15467197ddcebe144b88778b18a3",
+  "protocol_revision": "f072f2843f8a15467197ddcebe144b88778b18a3",
+  "source_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "environment": "Python 3.12.3 CPU, direct pins results/paper2/versions.txt",
+  "scope": "Frozen split sensitivity and training eligibility",
+  "remaining": "Track A complete. Track B requires a traceable builder, independent features, lawful use and pretraining boundaries.",
+  "rerun": "PYTHONPATH=src OPENBLAS_NUM_THREADS=1 python reviews/20261222T143549Z/split.py \"$V4_GIT\" \"$NEW_OUTPUT\"",
+  "missing": {
+    "inductive_performance": "WP01 reconstruction gates unresolved."
+  },
+  "evidence": {
+    "ridge": {
+      "status": "partial",
+      "analysis": "post hoc",
+      "unit": "linked component",
+      "seed": "42–44, bootstrap 5050",
+      "split": "row minus grouped",
+      "model": "ridge",
+      "comparator": "row",
+      "effect": [
+        [
+          0.433011943,
+          0.192836898,
+          0.480891928
+        ],
+        [
+          0.345713566,
+          0.125819351,
+          0.424078885
+        ]
+      ],
+      "direction": "positive",
+      "uncertainty": "estimate and conditional percentile limits",
+      "limitation": "Fixed fitted predictions",
+      "output": "paired_uncertainty.csv",
+      "verdict": "supported"
+    },
+    "lookup": {
+      "status": "partial",
+      "analysis": "post hoc",
+      "unit": "study family",
+      "seed": "42–44",
+      "split": "five folds",
+      "model": "lookup",
+      "comparator": "majority fallback",
+      "effect": 0.999007,
+      "direction": "high row F1",
+      "uncertainty": "seed mean",
+      "limitation": "Single-label families",
+      "output": "split_metrics.csv",
+      "verdict": "supported"
+    },
+    "null": {
+      "status": "partial",
+      "analysis": "post hoc",
+      "unit": "family",
+      "seed": 505,
+      "split": "fixed assignments",
+      "model": "nearest",
+      "comparator": "unrestricted permutation",
+      "effect": [
+        0.781494152,
+        0.129123079
+      ],
+      "direction": "descriptive",
+      "uncertainty": "1000 draws",
+      "limitation": "Fixed neighbors",
+      "output": "label_controls.csv",
+      "verdict": "supported"
+    },
+    "inductive": {
+      "status": "partial",
+      "analysis": "eligibility",
+      "unit": "study",
+      "seed": null,
+      "split": "pretraining not isolated",
+      "model": "graph encoder",
+      "comparator": "linear",
+      "effect": null,
+      "direction": "unknown",
+      "uncertainty": "unavailable",
+      "limitation": "Lineage unresolved",
+      "output": "model_eligibility.csv",
+      "verdict": "unsupported"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Exact CPDAG recovery for chain and cancellation,evidence.json,equivalence,chain vs cancellation,lower with cancellation,30 seeds per case,Four nodes only,supported
+Deletion detections with and without confounding,evidence.json,delete,clean vs latent,lower with latent,30 seeds per case,Idealized environments,supported
+False alarm rates in identical and noise-only settings,evidence.json,alarm,unchanged versus noise,higher with noise,seed MCSE,No power guarantee,supported
+Joint comparator wins across settings,evidence.json,gain,conditional and marginal,no joint win,descriptive,Six settings reuse five codes,supported

@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed 38 entries
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -p no:cacheprovider tests passed 24 upstream checks
+Reviewed official metadata and license notices. Five candidate decisions, no analytical downloads, no data-level QC or visual outputs.

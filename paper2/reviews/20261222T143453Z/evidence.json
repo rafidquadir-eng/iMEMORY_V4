@@ -1,0 +1,85 @@
+{
+  "wp": "WP06",
+  "status": "partial",
+  "source_revision": "f072f2843f8a15467197ddcebe144b88778b18a3",
+  "protocol_revision": "f072f2843f8a15467197ddcebe144b88778b18a3",
+  "source_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "environment": "Python 3.12.3 CPU, direct pins results/paper2/versions.txt",
+  "scope": "Causal stress tests and retrospective forecasts",
+  "remaining": "Distinct conditions, measurement alignment and replicate groups are missing. Verify these before an external forecast or empirical differential network.",
+  "rerun": "export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONHASHSEED=42\npython reviews/20261222T143453Z/graph.py \"$OUT\" \"$WP03_REPLAY\" dev\npython reviews/20261222T143453Z/graph.py \"$OUT\" \"$WP03_REPLAY\" eval",
+  "missing": {
+    "external_log_score": "No verified untouched condition groups."
+  },
+  "evidence": {
+    "equivalence": {
+      "status": "partial",
+      "analysis": "simulation",
+      "unit": "seed",
+      "seed": "6200-6229",
+      "split": "development-selected",
+      "model": "GSP",
+      "comparator": "chain vs cancellation",
+      "effect": [
+        0.966666667,
+        0.0333333333
+      ],
+      "direction": "lower with cancellation",
+      "uncertainty": "30 seeds per case",
+      "limitation": "Four nodes only",
+      "output": "graph_recovery.csv",
+      "verdict": "supported"
+    },
+    "delete": {
+      "status": "partial",
+      "analysis": "simulation",
+      "unit": "seed",
+      "seed": "6200-6229",
+      "split": "separate environments",
+      "model": "DCI",
+      "comparator": "clean vs latent",
+      "effect": [
+        30,
+        7
+      ],
+      "direction": "lower with latent",
+      "uncertainty": "30 seeds per case",
+      "limitation": "Idealized environments",
+      "output": "null_calibration.csv",
+      "verdict": "supported"
+    },
+    "alarm": {
+      "status": "partial",
+      "analysis": "simulation",
+      "unit": "seed",
+      "seed": "6200-6229",
+      "split": "independent environments",
+      "model": "DCI",
+      "comparator": "unchanged versus noise",
+      "effect": [
+        0.0,
+        0.166666667
+      ],
+      "direction": "higher with noise",
+      "uncertainty": "seed MCSE",
+      "limitation": "No power guarantee",
+      "output": "null_calibration.csv",
+      "verdict": "supported"
+    },
+    "gain": {
+      "status": "partial",
+      "analysis": "post hoc",
+      "unit": "code",
+      "seed": null,
+      "split": "controls fit and coded evaluation",
+      "model": "deletion",
+      "comparator": "conditional and marginal",
+      "effect": 0,
+      "direction": "no joint win",
+      "uncertainty": "descriptive",
+      "limitation": "Six settings reuse five codes",
+      "output": "forecast_by_setting.csv",
+      "verdict": "supported"
+    }
+  }
+}

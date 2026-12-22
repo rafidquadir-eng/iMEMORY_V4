@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed 38 entries
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -p no:cacheprovider tests passed 24 upstream checks
+180 development fits and 840 evaluation fits. Deprecation warning in graph dependency. No failures. Main forecast agrees to 1e-10. No rendering required.

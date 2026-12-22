@@ -1,0 +1,2 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+No atlas passed every inclusion gate,evidence.json,source,protocol,excluded,no estimation,Unknown overlap is not absent overlap,supported

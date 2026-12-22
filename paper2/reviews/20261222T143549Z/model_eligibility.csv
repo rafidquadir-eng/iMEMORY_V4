@@ -1,0 +1,7 @@
+track,model,decision,basis
+A,majority and class prior,run,training labels only
+A,family shortcut,run,training lookup with majority fallback
+A,ridge and nearest,run,frozen representations with prior exposure
+B,linear and PCA and MLP,blocked,unverified independent input features
+B,homogeneous and heterogeneous graph,blocked,unverified configuration and feature lineage
+B,shuffled edge and transfer ablations,blocked,no eligible builder or pretraining split

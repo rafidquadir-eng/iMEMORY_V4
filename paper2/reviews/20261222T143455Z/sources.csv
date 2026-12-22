@@ -1,0 +1,6 @@
+source,issuer,release,url,terms,terms_url,advertised_size,local_analysis,pairing,aggregate_redistribution
+PBMC,Parse Biosciences,10M cytokines,https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/,CC BY-NC 4.0,same,6 GB pseudobulk,hold for use clearance,no,hold
+CD4,CZI Virtual Cells,v1.0,https://virtualcellmodels.cziscience.com/dataset/genome-scale-tcell-perturb-seq,MIT listed retain notices,same,unknown,conditional on verified matched controls,no,conditional on notices and privacy
+L1000-I,Broad GEO,GSE92742,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742,third-party rights unresolved,https://www.ncbi.nlm.nih.gov/home/about/policies/,19.9 Gb Level5 gz,hold,no,hold
+L1000-II,Broad GEO,GSE70138 2017-03-06,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70138,third-party rights unresolved,https://www.ncbi.nlm.nih.gov/home/about/policies/,5.0 Gb Level5 gz,hold,no,hold
+JUMP,Broad and consortium,cpg0016,https://broadinstitute.github.io/jump_hub/explanations/data_description.html,Gallery CC0 1.0 cite source and exclude external annotations,https://registry.opendata.aws/cellpainting-gallery/,unknown well profiles,conditional on fold-safe preprocessing,no,core only subject to attribution review

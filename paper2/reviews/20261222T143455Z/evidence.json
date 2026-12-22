@@ -1,0 +1,31 @@
+{
+  "wp": "WP07",
+  "status": "partial",
+  "source_revision": "f072f2843f8a15467197ddcebe144b88778b18a3",
+  "protocol_revision": "f072f2843f8a15467197ddcebe144b88778b18a3",
+  "source_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "environment": "Python 3.12.3 CPU, direct pins results/paper2/versions.txt",
+  "scope": "External source qualification",
+  "remaining": "Verify a versioned subset with lawful use, measured outcomes, matched controls, identity descriptors and independent replicate groups before a locked amendment.",
+  "rerun": "python -c \"import csv; rows=list(csv.DictReader(open('reviews/20261222T143455Z/sources.csv'))); assert len(rows)==5 and all(r['pairing']=='no' for r in rows)\"",
+  "missing": {
+    "data_level_intersection": "No qualified source pair or authorized analytic join."
+  },
+  "evidence": {
+    "source": {
+      "status": "partial",
+      "analysis": "metadata",
+      "unit": "release",
+      "seed": null,
+      "split": "eligibility only",
+      "model": "source review",
+      "comparator": "protocol",
+      "effect": 0,
+      "direction": "excluded",
+      "uncertainty": "no estimation",
+      "limitation": "Unknown overlap is not absent overlap",
+      "output": "sources.csv",
+      "verdict": "supported"
+    }
+  }
+}

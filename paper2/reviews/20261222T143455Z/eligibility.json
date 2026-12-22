@@ -1,0 +1,12 @@
+{
+  "access":"2026-12-22", "scope":"metadata only", "qualified":[],
+  "row_support":null,"intersection":null,"orphan_and_many_to_many":null,
+  "expanded_bytes":null,"input_hashes":null,"actual_transfer_bytes":null,
+  "reason":"No analytical dataset transfer. No verified pair. Unknown coverage is not zero.",
+  "references":[
+    "https://clue.io/connectopedia/lincs_cmap_data",
+    "https://clue.io/connectopedia/guide_to_geo_l1000_data",
+    "https://broadinstitute.github.io/jump_hub/reference/02_production_metadata.html",
+    "https://broadinstitute.github.io/jump_hub/howto/notebooks/11_retrieve_profiles.html"
+  ]
+}

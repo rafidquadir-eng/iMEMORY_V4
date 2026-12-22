@@ -1,0 +1,5 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Ridge loss by family and connected split,evidence.json,ridge,row,positive,estimate and conditional percentile limits,Fixed fitted predictions,supported
+Train-only lookup for random rows,evidence.json,lookup,majority fallback,high row F1,seed mean,Single-label families,supported
+Stratified null means for row and linked splits,evidence.json,null,unrestricted permutation,descriptive,1000 draws,Fixed neighbors,supported
+Unseen-study encoder performance established,evidence.json,inductive,linear,unknown,unavailable,Lineage unresolved,unsupported

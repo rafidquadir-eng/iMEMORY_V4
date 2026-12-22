@@ -1,0 +1,6 @@
+source,measured_unit,control,grouping,unresolved
+PBMC,Pseudobulks and 12 donors across 90 cytokines,PBS,donor and perturbation within lineage,Lineage and donor coverage per control unverified
+CD4,Guide by donor by context UMI sums and separate target DE layers,non-targeting guides,Group targets across guides and contexts,Guide QC and control support unverified across four donors
+L1000-I,Replicate consensus GCTX,verify vehicle,structure and aliases across releases,Check landmark flags and dose time line and consensus QC
+L1000-II,Replicate consensus GCTX,verify vehicle,structure and aliases across releases,Cross-release duplication and matching unknown
+JUMP,U2OS well Parquet with about five compound replicates,negative controls,structure across plates and sites,Cell count and activity documented but completeness and toxicity unknown
