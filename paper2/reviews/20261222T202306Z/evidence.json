@@ -1,0 +1,99 @@
+{
+  "source_revision": "1231cec912f2967eb70cbaf35b08f079c10102b6",
+  "protocol_revision": "1231cec912f2967eb70cbaf35b08f079c10102b6",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "WP03, WP06 and WP10 · Calibration and offline design",
+  "rerun": "export OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=42\np=$PWD\nd=$PWD/reviews/20261222T202306Z\nout=$(mktemp -d)\npython src/replay_wp.py 03 \"$out/replay\" --fetch-sachs\npython reviews/20261222T151502Z/checks/policy_exact.py | cmp - reviews/20261222T151502Z/supplement/policy_exact.csv\nfor stage in dev eval\ndo\n  mkdir \"$out/$stage\"\n  (cd \"$out/$stage\" && python \"$d/calibrate.py\" \"$stage\" && python \"$d/heterogeneous.py\" \"$p\" \"$stage\")\ndone",
+  "missing": {
+    "empirical_DCI": {
+      "estimate": null,
+      "reason": "independent aligned environments unavailable"
+    },
+    "policy_transfer": {
+      "estimate": null,
+      "reason": "simulation only"
+    }
+  },
+  "evidence": {
+    "sachs": {
+      "status": "reproduced",
+      "analysis": "source replay",
+      "unit": "link",
+      "seed": 42,
+      "split": "retrospective",
+      "comparator": "17 and 20 links",
+      "effect": 7,
+      "direction": "unoriented",
+      "uncertainty": "row stability",
+      "limitation": "no donor independence",
+      "output": "reviews/20261222T142850Z/graph_audit.csv",
+      "reviewer_verdict": "supported"
+    },
+    "shortcut": {
+      "status": "complete",
+      "analysis": "simulation",
+      "unit": "world",
+      "seed": "33100-33199",
+      "split": "fresh seeds",
+      "comparator": "cancellation",
+      "effect": 0.97,
+      "direction": "higher",
+      "uncertainty": "paired MCSE .017145",
+      "limitation": "four nodes",
+      "output": "contrasts.csv",
+      "reviewer_verdict": "supported"
+    },
+    "dci": {
+      "status": "complete",
+      "analysis": "simulation",
+      "unit": "world",
+      "seed": "33100-33199",
+      "split": "fresh seeds",
+      "comparator": "latent cause",
+      "effect": 0.66,
+      "direction": "higher",
+      "uncertainty": "paired MCSE .04761",
+      "limitation": "one changed pair",
+      "output": "contrasts.csv",
+      "reviewer_verdict": "supported"
+    },
+    "noise": {
+      "status": "complete",
+      "analysis": "simulation",
+      "unit": "world",
+      "seed": "33100-33199",
+      "split": "fresh seeds",
+      "comparator": "null",
+      "effect": 0.04,
+      "direction": "higher",
+      "uncertainty": "paired MCSE .02429",
+      "limitation": "one noise change",
+      "output": "contrasts.csv",
+      "reviewer_verdict": "supported"
+    },
+    "policy": {
+      "status": "complete",
+      "analysis": "simulation",
+      "unit": "world",
+      "seed": "41100-42099",
+      "split": "sealed four",
+      "comparator": "random",
+      "effect": [
+        -0.004440120112,
+        -0.00428144501
+      ],
+      "direction": "lower",
+      "uncertainty": "exact and simulated paired MCSE",
+      "limitation": "specific generator",
+      "output": "policy_comparison.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T142850Z/CHECKPOINT.md",
+    "reviews/20261222T143453Z/CHECKPOINT.md",
+    "reviews/20261222T143842Z/CHECKPOINT.md",
+    "reviews/20261222T151502Z/CHECKPOINT.md"
+  ]
+}

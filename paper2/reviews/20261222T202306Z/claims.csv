@@ -1,0 +1,6 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Sachs matched links,evidence.json,sachs,17 and 20 links,unoriented,row stability,no donor independence,supported
+Exact GSP recovery,evidence.json,shortcut,cancellation,higher,paired MCSE .017145,four nodes,supported
+Deletion recall,evidence.json,dci,latent cause,higher,paired MCSE .04761,one changed pair,supported
+Noise false alarms,evidence.json,noise,null,higher,paired MCSE .02429,one noise change,supported
+Information area,evidence.json,policy,random,lower,exact and simulated paired MCSE,specific generator,supported
