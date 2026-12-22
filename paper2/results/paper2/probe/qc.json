@@ -1,0 +1,12 @@
+{
+  "duplicate_vectors_with_multiple_labels": 66,
+  "duplicate_vectors_with_multiple_families": 80,
+  "component_rounding_unique": {
+    "6": 34030,
+    "5": 32221,
+    "4": 31999,
+    "3": 31965
+  },
+  "ridge_oof_replays": 9,
+  "nearest_predictions_checked": 441
+}

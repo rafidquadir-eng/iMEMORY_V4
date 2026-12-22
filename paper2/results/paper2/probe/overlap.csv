@@ -1,0 +1,10 @@
+scheme,seed,rows_family_seen,rows_exact_seen
+connected,42,0,0
+connected,43,0,0
+connected,44,0,0
+family,42,0,203
+family,43,0,207
+family,44,0,199
+row,42,45622,239
+row,43,45620,224
+row,44,45609,237

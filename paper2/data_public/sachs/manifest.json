@@ -1,0 +1,76 @@
+{
+  "citation": "Sachs et al., Science (2005)",
+  "doi": "10.1126/science.1105809",
+  "provider": "bnlearn",
+  "files": {
+    "bnlearn.html": {
+      "url": "https://www.bnlearn.com/research/sachs05/",
+      "sha256": "9cccec05331c14c50f25e0be7f6e6445959d2bb1dca0c2303c144a01daa89ddd",
+      "size": 60480
+    },
+    "sachs-dag-from-the-paper-1.svg": {
+      "url": "https://www.bnlearn.com/research/sachs05/figure/sachs-dag-from-the-paper-1.svg",
+      "sha256": "7492bd66377702b14aa919aeb55872de5e01b830e7312436dd3b892da9469c02",
+      "size": 61415
+    },
+    "sachs.data.txt": {
+      "url": "https://www.bnlearn.com/research/sachs05/sachs.data.txt",
+      "sha256": "f780c7cb4bb92fc5fa478307f2df88ac5661787931cf4b9196a34ea059a01132",
+      "size": 44427
+    },
+    "sachs.interventional.txt": {
+      "url": "https://www.bnlearn.com/research/sachs05/sachs.interventional.txt",
+      "sha256": "b4414fdc268c28cc48ecce2c38078caa57fd436dd77d78d6e778e3ab5bbadf26",
+      "size": 129675
+    },
+    "edges.csv": {
+      "arcs": 17,
+      "sha256": "1a22cf6728382dc0cdbf7fda8e223f30e9682ac1beadf22caaeaf913806ce43e"
+    },
+    "edges_full.csv": {
+      "arcs": 20,
+      "sha256": "bf1f8974cb15ebc9e75796a0eebb17dda5d2686c4ba08e741e3da6a890311b06"
+    }
+  },
+  "columns": [
+    "Raf",
+    "Mek",
+    "Plcg",
+    "PIP2",
+    "PIP3",
+    "Erk",
+    "Akt",
+    "PKA",
+    "PKC",
+    "P38",
+    "Jnk"
+  ],
+  "continuous_rows": 853,
+  "discrete_rows": 5400,
+  "INT": {
+    "0": {
+      "count": 1800,
+      "target": null
+    },
+    "2": {
+      "count": 600,
+      "target": "Mek"
+    },
+    "4": {
+      "count": 600,
+      "target": "PIP2"
+    },
+    "7": {
+      "count": 600,
+      "target": "Akt"
+    },
+    "8": {
+      "count": 600,
+      "target": "PKA"
+    },
+    "9": {
+      "count": 1200,
+      "target": "PKC"
+    }
+  }
+}

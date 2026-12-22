@@ -1,0 +1,3 @@
+# Probe design
+
+After inspecting the earlier split audit, before fitting these probes, compare pooled out-of-fold macro F1 across five-fold stratified row and stratified family splits for seeds 42, 43 and 44. Include a sensitivity partition grouping families connected by byte-identical vectors. Fix a training-fold majority classifier, ridge classifier with alpha 1 on training-standardized vectors, and exact Euclidean nearest neighbor on raw embeddings. Report pooled accuracy too. These are diagnostics of split sensitivity in archived features, with no model selection. Ground truth is the archived study class. Prior representation training exposure prevents a claim of independent generalization. No raw rows exported.

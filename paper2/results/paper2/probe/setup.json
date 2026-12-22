@@ -1,0 +1,18 @@
+{
+  "revision": "1e4771327e8526b083d658845e700addc8a2c82e",
+  "rows": 45670,
+  "families": 829,
+  "merged_families": 798,
+  "families_single_label": 829,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "folds": 5,
+  "independent_encoder_evaluation": false
+}
