@@ -1,0 +1,4 @@
+Planning amendment only. No new analyses or manuscript builds.
+PASS baseline manifest verification and prior WP01–WP11 index validation.
+PASS 31 existing tests including the seven historical WP11 checks.
+Scientific claims remain bounded by the preceding audited revision.

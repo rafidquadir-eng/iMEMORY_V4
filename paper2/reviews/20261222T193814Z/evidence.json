@@ -1,0 +1,23 @@
+{
+  "source_revision": "b88ee34294978974c185fa74d356cc43618120e3",
+  "analysis": "execution plan only",
+  "status": "pending",
+  "estimate": null,
+  "reason": "Requires separate endpoint locks and empirical runs",
+  "scope": [
+    "WP01",
+    "WP02",
+    "WP03",
+    "WP04",
+    "WP05",
+    "WP06",
+    "WP07",
+    "WP08",
+    "WP09",
+    "WP10",
+    "WP11"
+  ],
+  "plan": "TRANSLATIONAL_PLAN.md",
+  "plan_sha256": "b32381abeda8ae6499cd26f923649def75f564fcd874fec9240536c486ad622f",
+  "reviewer_verdict": "No new empirical claims to evaluate"
+}
