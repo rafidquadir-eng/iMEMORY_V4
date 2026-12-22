@@ -1,0 +1,75 @@
+{
+  "source_revision": "1fdba653a7bb87185ce388222acded0f0f7e4114",
+  "protocol_revision": "1fdba653a7bb87185ce388222acded0f0f7e4114",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "C2 and C3a · Recorded labels and pooled response prediction",
+  "rerun": "set -eu\numask 077\np=$PWD\npython -B src/run_cycle_checks.py\ncd \"${PRIVATE_RUN:?}\"\n(cd inputs && sha256sum --strict -c \"$p/reviews/20261222T230004Z/input_hashes.csv\")\npython \"$p/src/cohort.py\"\npython \"$p/src/retrieval.py\" prepare\nsha256sum blind.npz > predictions.sha256\nsha256sum -c predictions.sha256\npython \"$p/src/retrieval.py\" score\npython \"$p/src/independent.py\"\npython \"$p/src/retrieval.py\" qc\npython \"$p/src/landmark.py\"\npython \"$p/src/panel.py\" design\npython \"$p/src/panel.py\" train\npython \"$p/src/response.py\" fit\nsha256sum fit?.npz > cd4.sha256\npython \"$p/src/panel.py\" test\nsha256sum -c cd4.sha256\npython \"$p/src/response.py\" score\npython \"$p/src/check_panel.py\"",
+  "missing": {
+    "paired_expression": {
+      "estimate": null,
+      "reason": "no exact overlap"
+    },
+    "donor": {
+      "estimate": null,
+      "reason": "pooled effects only"
+    }
+  },
+  "evidence": {
+    "retrieval": {
+      "status": "partial",
+      "analysis": "descriptive",
+      "unit": "target",
+      "seed": 42,
+      "split": "plate and scaffold",
+      "comparator": "structure",
+      "effect": -0.003960410828,
+      "direction": "negative",
+      "uncertainty": "2000 conditional target draws [-0.01969,0.01121]",
+      "limitation": "one held-out plate",
+      "output": "matched_nulls.csv",
+      "reviewer_verdict": "supported"
+    },
+    "cd4": {
+      "status": "partial",
+      "analysis": "descriptive",
+      "unit": "target",
+      "seed": 42,
+      "split": "identity",
+      "comparator": "ridge and disabled",
+      "effect": 0.000517264781,
+      "direction": "higher error",
+      "uncertainty": "2000 conditional target draws [-0.000276,0.001383]",
+      "limitation": "pooled summary",
+      "output": "paired_effects.csv",
+      "reviewer_verdict": "supported"
+    },
+    "joint": {
+      "status": "complete",
+      "analysis": "coverage",
+      "unit": "compound",
+      "seed": null,
+      "split": "exact full key",
+      "comparator": "locked test",
+      "effect": 0,
+      "direction": "absent",
+      "uncertainty": "census of selected files",
+      "limitation": "delta subset only",
+      "output": "delta_coverage.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T230004Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/check_panel.py": "77468ea05cb9cba3326616fdacd921bea27a6c9356e05ec99134576415832475",
+    "src/independent.py": "3b09c889f7430b4ff74f4ba722bb1d8b2c88f10c5eadca3fd10cba1af0a058ee",
+    "src/landmark.py": "f278a4e28d74f187577fe55c4645a48b35759e8a0437b78db63ee247630af653",
+    "src/panel.py": "5edb50eb20130e8757b31fee16d204ed09c5419ee68841208c87a435f4d1031d",
+    "src/ranges.py": "2046156a13bbef8661cdb6e2ab5537f603d70dfea35652faca0fd0f632487795",
+    "src/response.py": "10b8c6d7f439d380e50466f3571f5d26f5c75f2a0b758db9f373162ff2ad11a5",
+    "src/retrieval.py": "d7f25aef6488f3e341b8bd25b582a3270b19417878a64b3c24a438fca30a284b",
+    "tests/test_prediction.py": "f80e0a713ed32f5984d750071b0f78ade56dd02f6f02aa1e71c73bccaa747983"
+  }
+}

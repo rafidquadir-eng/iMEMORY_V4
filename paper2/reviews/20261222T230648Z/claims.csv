@@ -1,0 +1,4 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+No estimated improvement on source 5,evidence.json,retrieval,structure,negative,"2000 conditional target draws [-0.01969,0.01121]",one held-out plate,supported
+Messaging missed the required improvement,evidence.json,cd4,ridge and disabled,higher error,"2000 conditional target draws [-0.000276,0.001383]",pooled summary,supported
+No shared delta compounds in locked test,evidence.json,joint,locked test,absent,census of selected files,delta subset only,supported

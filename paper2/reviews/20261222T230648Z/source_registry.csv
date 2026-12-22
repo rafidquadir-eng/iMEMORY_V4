@@ -1,0 +1,9 @@
+provider,version,record,date,digest,unit,assay,control,correction,terms,attribution,compute,link,model_export,aggregate,prior,eligibility
+JUMP Gallery,1819876,https://registry.opendata.aws/cellpainting-gallery/,2026-12-22,C1 input_hashes,well,U2OS,vehicle,plate vehicle,CC0 with BSD metadata,Chandrasekaran et al,yes,yes,no,yes,filtered pilot,raw summaries only
+Zenodo,20142386,doi:10.5281/zenodo.20142386,2026-12-22,C1 input_hashes,profile,Cell Painting,upstream,filtered,CC0,JUMP consortium,yes,yes,no,yes,exposed,development
+Zenodo,21800106,doi:10.5281/zenodo.21800106,2026-12-22,C1 input_hashes,compound,ChEMBL33,none,binary,CC BY-SA 3.0,JUMP and ChEMBL,yes,yes,no,attributed share alike,pilot subset,annotations only
+LINCS,delta,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742,2026-12-22,d7b5dfb1c76ebf5ce20b295902906223b0aaef074dd37d6cdde2c576a54bc100,instance,L1000,vehicle,L2,LINCS release policy,LINCS Broad,yes,exact keys,no,yes,metadata,QC only
+LINCS,II,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70138,2026-12-22,C1 input_hashes,signature,L1000,vehicle,consensus,LINCS release policy,LINCS Broad,metadata,exact keys,no,yes,metadata,no expression matrix
+CZI,DE_stats,https://virtualcellmodels.cziscience.com/dataset/genome-scale-tcell-perturb-seq,2026-12-22,model_card,target setting,CD4,NTC,pooled DE,MIT,Zhu et al,summary,groups,no,yes,schema,descriptive
+HGNC,complete set,https://www.genenames.org/download/statistics-and-files/,2026-12-22,C1 input_hashes,gene,annotation,none,upstream,CC0,HGNC,yes,groups,no,yes,aliases,descriptor
+Parse,PBMC,https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/,2026-12-22,not acquired,unknown,PBMC,PBS,unverified,CC BY-NC 4.0,Parse,no,no,no,no,metadata,noncommercial eligibility unresolved

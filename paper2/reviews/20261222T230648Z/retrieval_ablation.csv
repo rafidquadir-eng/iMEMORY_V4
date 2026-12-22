@@ -1,0 +1,4 @@
+split,both,structure_only,morphology_only,neither
+val,0,4,2,51
+test,3,5,3,40
+same,0,8,2,41
