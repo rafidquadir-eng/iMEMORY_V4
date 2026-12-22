@@ -1,0 +1,5 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Class rule reproduces projected union,evidence.json,class,union,same,exact equality,one device,supported
+Variance reduced replay area on average,evidence.json,policy,random,lower,"split quantiles [-1.0453,0.0202]",overlapping pool,supported
+No forward improvement established by blocked null,evidence.json,mouse,permutation,lower,nominal p 0.093,unverified batch labels,supported
+Small sample reduces fork recovery,evidence.json,stress,500 samples,lower,100 per setting,Gaussian,supported

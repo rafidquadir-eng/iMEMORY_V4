@@ -1,0 +1,98 @@
+{
+  "source_revision": "230ee9857ea577f1ad09848d72dd575826c77b9f",
+  "protocol_revision": "1fdba653a7bb87185ce388222acded0f0f7e4114",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "C3b–C4 · Graph controls, offline replay and translation boundary",
+  "rerun": "set -eu\numask 077\npython -B src/run_cycle_checks.py\np=$PWD\ncd \"${PRIVATE_RUN:?}\"\n# Reuse private C2 inputs and arrays. See reviews/20261222T202544Z for the two prior source recipes.\npython \"$p/src/exploration.py\"\npython \"$p/src/offline.py\" \"$p\" \"$LIGHT_ZIP\"\npython \"$p/src/pair_check.py\" \"$p\" \"$MOUSE_DIR\"\npython \"$p/src/structure_stress.py\"",
+  "missing": {
+    "historical": {
+      "estimate": null,
+      "reason": "lineage and lawful reference pair absent"
+    },
+    "clinical": {
+      "estimate": null,
+      "reason": "authorization and endpoint"
+    },
+    "APOLLO": {
+      "estimate": null,
+      "reason": "runtime and pairs"
+    }
+  },
+  "evidence": {
+    "class": {
+      "status": "complete",
+      "analysis": "post hoc",
+      "unit": "actuator",
+      "seed": 42,
+      "split": "leave one out",
+      "comparator": "union",
+      "effect": 0,
+      "direction": "same",
+      "uncertainty": "exact equality",
+      "limitation": "one device",
+      "output": "orientation_disagreement.csv",
+      "reviewer_verdict": "supported"
+    },
+    "policy": {
+      "status": "partial",
+      "analysis": "retrospective",
+      "unit": "split",
+      "seed": 42,
+      "split": "100 shared orders",
+      "comparator": "random",
+      "effect": -0.1060191916,
+      "direction": "lower",
+      "uncertainty": "split quantiles [-1.0453,0.0202]",
+      "limitation": "overlapping pool",
+      "output": "policy_risk.csv",
+      "reviewer_verdict": "supported"
+    },
+    "mouse": {
+      "status": "partial",
+      "analysis": "post hoc",
+      "unit": "diet",
+      "seed": 42,
+      "split": "five folds",
+      "comparator": "permutation",
+      "effect": 16.37206518,
+      "direction": "lower",
+      "uncertainty": "nominal p 0.093",
+      "limitation": "unverified batch labels",
+      "output": "pairing_nulls.csv",
+      "reviewer_verdict": "supported"
+    },
+    "stress": {
+      "status": "complete",
+      "analysis": "simulation",
+      "unit": "draw",
+      "seed": 41000,
+      "split": "100 seeds",
+      "comparator": "500 samples",
+      "effect": [
+        0.38,
+        0.99
+      ],
+      "direction": "lower",
+      "uncertainty": "100 per setting",
+      "limitation": "Gaussian",
+      "output": "graph_calibration.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T230648Z/CHECKPOINT.md",
+    "reviews/20261222T202306Z/CHECKPOINT.md",
+    "reviews/20261222T202544Z/CHECKPOINT.md",
+    "reviews/20261222T202835Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/contracts.py": "a11a8ef3073299dd623e7d7ed26a42262715b155ba983bab5ea9d684b6984bdb",
+    "src/exploration.py": "79aa86723be4f61a29228868b78e5f411c3cb041858e9584c8051d85274589ca",
+    "src/offline.py": "94b80267a18e15dd116c907991e3a4465da1266912fd9509a8c1e572fb58eb31",
+    "src/pair_check.py": "05938e6afffa2eb24bb311f082960090e5a6abe281483309bc74d64cb91c7909",
+    "src/structure_stress.py": "d1857710c5922d094fdbfffab56bbb003f85a23df453b6d838ce4895771b52e0",
+    "tests/test_challenges.py": "757bc03ce2715953c417b326d65800831cd78d352b5574efe2f1b79fe230cca6",
+    "tests/test_controls.py": "5b8f1dd338fb9ff6b5fe613d4eb377b1727a02493055fd4455f3c98cabe85f56"
+  }
+}

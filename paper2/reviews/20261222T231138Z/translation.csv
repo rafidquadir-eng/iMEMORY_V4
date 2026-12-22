@@ -1,0 +1,5 @@
+source,specimen,timing,claim,decision,why,requirements
+GSE200306,renal compartments,flare and repeat biopsy,tissue triangulation,conditional,median eight months with six to fifteen month range and categorical response,approved linkage and measured timing plus independent exposure history
+GSE88884,blood,baseline SLE,renal prognosis,exclude,population mismatch,appropriate LN phenotype
+GSE113342,renal,repeat flare,external validation,exclude,known alias exposure and timing,unexposed cohort
+GSE32591,renal,compartment arrays,external validation,exclude,known alias exposure and endpoint mismatch,unexposed cohort

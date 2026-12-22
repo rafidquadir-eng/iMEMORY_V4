@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -B src/run_cycle_checks.py with matched historical board. Raw discovery retains six board mismatch failures.
+47 current and seven historical checks passed at C2. Replayed all aggregate and private prediction arrays. Six additional challenge tests. Sachs replay exact. Prior calibration and policy evaluation matched. pgmpy deprecation warning. Human review pending.

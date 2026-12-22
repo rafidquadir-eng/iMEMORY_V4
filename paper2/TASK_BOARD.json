@@ -1,5 +1,5 @@
 {
-  "phases_1_4": {"plan":"PHASES_1_4_EXECUTION_PLAN.md","registration":"reviews/20261222T230004Z/CHECKPOINT.md","benchmarks":"reviews/20261222T230648Z/CHECKPOINT.md"},
+  "phases_1_4": {"plan":"PHASES_1_4_EXECUTION_PLAN.md","registration":"reviews/20261222T230004Z/CHECKPOINT.md","benchmarks":"reviews/20261222T230648Z/CHECKPOINT.md","controls":"reviews/20261222T231138Z/CHECKPOINT.md"},
   "project": "iMEMORY Paper 2",
   "branch": "paper2/benchmark-audit",
   "source_commit": "1e4771327e8526b083d658845e700addc8a2c82e",

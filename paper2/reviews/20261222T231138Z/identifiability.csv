@@ -1,0 +1,8 @@
+premise,diagnostic,status,permitted
+single latent target,compound pleiotropy and pooled assigned perturbation,unverified,observed assignment
+coverage,finite tested subset with unknown latent dimension,unverified,observed support only
+adequate independent samples,shared reference populations and one device,unverified,conditional errors
+support interior,discrete commands and contexts,unverified,no support extrapolation
+full column rank polynomial mixing,no known measurement map,unverified,no inverse claim
+linear interventional faithfulness,near cancellation sensitivity,unverified,stress only
+additional edgewise dependence,chain and fork share observational equivalence class,unverified,no adjacency or latent closure claim

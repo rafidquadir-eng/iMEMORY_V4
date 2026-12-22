@@ -1,0 +1,5 @@
+direction,method,mse
+gene_lipid,rewired_summary,16.608823064083293
+gene_lipid,typed,16.522699882780714
+lipid_gene,rewired_summary,0.12514780015216104
+lipid_gene,typed,0.13826538895192708
