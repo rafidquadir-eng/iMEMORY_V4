@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -B src/run_cycle_checks.py with matched historical board. Raw discovery retains six board mismatch failures.
+Broad and GCT digests checked. Both PBS panels have 12 unique blocks and 40352 features with integer entries but failed exact totals (11 and 4 mismatches). Parse summary ZIP pinned by ETag with bounded requests and member CRC. No fresh treated outcome.
