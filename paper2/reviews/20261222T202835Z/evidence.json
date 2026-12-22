@@ -1,0 +1,103 @@
+{
+  "source_revision": "2b24a7100d23b082a0d182d9ed0347f63bf0e449",
+  "protocol_revision": "1231cec912f2967eb70cbaf35b08f079c10102b6",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "WP02, WP05, WP07 and WP11 · Development controls and eligibility",
+  "rerun": "export OPENBLAS_NUM_THREADS=1\ng=$(git rev-parse --absolute-git-dir)\nd=$PWD/reviews/20261222T202835Z\npython \"$d/exposure.py\" \"$g\" | cmp - \"$d/exposure.csv\"\npython reviews/20261222T151502Z/checks/ridge_weight.py \"$g\" | cmp - reviews/20261222T151502Z/supplement/ridge_weight.csv\npython -m pytest -p no:cacheprovider -q \"$d/test_contract.py\" \"$d/fault_review.py\"\npython \"$d/inductive.py\" \"$MOUSE_DIR\" reviews/20261222T202544Z/mouse.sha256 | cmp - \"$d/ablation_metrics.csv\"",
+  "missing": {
+    "transfer": {
+      "estimate": null,
+      "reason": "Unknown pretraining and feature lineage"
+    },
+    "clinical": {
+      "estimate": null,
+      "reason": "No authorization or paired release"
+    },
+    "assisted_cost": {
+      "estimate": null,
+      "reason": "Not metered"
+    }
+  },
+  "evidence": {
+    "aliases": {
+      "status": "reproduced",
+      "analysis": "export regression",
+      "unit": "accession family",
+      "seed": null,
+      "split": "all",
+      "comparator": "raw prefixes",
+      "effect": 3,
+      "direction": "merged",
+      "uncertainty": "exact count",
+      "limitation": "no donor inference",
+      "output": "exposure.csv",
+      "reviewer_verdict": "supported"
+    },
+    "weight": {
+      "status": "reproduced",
+      "analysis": "post hoc",
+      "unit": "linked component",
+      "seed": 5050,
+      "split": "reused folds",
+      "comparator": "inverse size",
+      "effect": 0.3902371954,
+      "direction": "smaller with inverse size",
+      "uncertainty": "fixed-prediction interval .15313 to .43636",
+      "limitation": "exposed encoder",
+      "output": "reviews/20261222T151502Z/supplement/ridge_weight.csv",
+      "reviewer_verdict": "supported"
+    },
+    "typed": {
+      "status": "partial",
+      "analysis": "post hoc",
+      "unit": "diet",
+      "seed": "110-114 rewiring",
+      "split": "reused holdouts",
+      "comparator": "raw ridge",
+      "effect": -0.739873155,
+      "direction": "lower",
+      "uncertainty": "range -2.536 to .113",
+      "limitation": "one study",
+      "output": "ablation_metrics.csv",
+      "reviewer_verdict": "supported"
+    },
+    "external": {
+      "status": "blocked",
+      "analysis": "eligibility",
+      "unit": "series",
+      "seed": null,
+      "split": "metadata only",
+      "comparator": "matched cohort",
+      "effect": null,
+      "direction": "unavailable",
+      "uncertainty": "none",
+      "limitation": "clinical authorization and comparable follow-up missing",
+      "output": "ln_eligibility.csv",
+      "reviewer_verdict": "unsupported"
+    },
+    "defects": {
+      "status": "partial",
+      "analysis": "synthetic",
+      "unit": "fixture",
+      "seed": null,
+      "split": "one pass",
+      "comparator": "six clean",
+      "effect": [
+        6,
+        6
+      ],
+      "direction": "zero false positives",
+      "uncertainty": "fixed examples",
+      "limitation": "defect classes known",
+      "output": "fault_review.py",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T142917Z/CHECKPOINT.md",
+    "reviews/20261222T143549Z/CHECKPOINT.md",
+    "reviews/20261222T151502Z/CHECKPOINT.md",
+    "reviews/20261222T202544Z/CHECKPOINT.md"
+  ]
+}

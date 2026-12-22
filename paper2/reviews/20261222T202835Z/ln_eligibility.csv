@@ -1,0 +1,5 @@
+accession,design,export_alias_hit,verdict,blocking_evidence,source
+GSE200306,serial renal biopsies at flare and after treatment,0,conditional triangulation,35 glomerular and 46 tubulointerstitial pairs do not certify independent week 24 UPCR linkage,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200306
+GSE88884,baseline whole blood SLE trials,0,exclude,population and tissue mismatch,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE88884
+GSE113342,first and repeat renal flare,1,exclude,known archive overlap and timing mismatch,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113342
+GSE32591,renal compartment arrays,1,exclude,known archive overlap and endpoint not verified,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32591

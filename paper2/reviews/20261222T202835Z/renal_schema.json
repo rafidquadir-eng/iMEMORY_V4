@@ -1,0 +1,15 @@
+{
+ "scope":"Synthetic contract only. No clinical import interface. A future lock must replace illustrative windows and confirm units, consent, oversight, storage and lineage.",
+ "tables":{
+  "donor":["internal_key","study","enrolment_day","baseline_severity","ancestry","site"],
+  "visit":["internal_key","visit_key","actual_day","scheduled_day","therapy_start_day"],
+  "measurement":["visit_key","analyte","value","unit","censor","assay_limits"],
+  "specimen":["visit_key","specimen_key","compartment","collection_day","handling_batch"],
+  "assay":["specimen_key","modality","measured","available_day","batch","cell_composition"]
+ },
+ "joins":"One donor per visit. One visit per specimen. Block all linked samples and aliases before splitting. Require documented measured modalities with matching time and compartment. Do not impute outcomes.",
+ "candidate":"Baseline minus augmented held-out donor MAE of log UPCR at week 24. Baseline includes log UPCR. Exclude nonpositive and censored observations pending a justified rule. Albumin is not a substitute.",
+ "missingness":"Compare included and lost donors by baseline severity, site and treatment. Require overlap diagnostics and effective sample size before weighting. Sensitivity to informative dropout required.",
+ "diagram":"Severity, kidney function and ancestry can precede treatment and outcome. Site influences treatment, handling and follow-up. Treatment can mediate baseline to later outcome. Follow-up conditioned on severity and response can select a collider. Adjust composition only for a prespecified within-lineage question.",
+ "discovery":"No fixed marker list. Define eligible coverage and pathway families before outcomes. Assess within-lineage shifts, stability, BH within a declared family and independent direction replication. No clinical action or mechanism inferred."
+}

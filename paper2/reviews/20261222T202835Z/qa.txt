@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -p no:cacheprovider -q tests reviews/20261222T144608Z/test_checkpoint.py passed 31 checks
+Mock endpoint checks and absorption passed 8 tests. Fault checklist passed. Input receipt and alias counts verified. Five MLP warnings. MOUSE_DIR points to the four public conversions in the empirical checkpoint. No draft pages included.

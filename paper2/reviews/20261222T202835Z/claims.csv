@@ -1,0 +1,6 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Families with multiple raw prefixes,evidence.json,aliases,raw prefixes,merged,exact count,no donor inference,supported
+Change in row versus family split gap,evidence.json,weight,inverse size,smaller with inverse size,fixed-prediction interval .15313 to .43636,exposed encoder,supported
+Typed minus raw ridge MSE,evidence.json,typed,raw ridge,lower,range -2.536 to .113,one study,supported
+LN validation,evidence.json,external,matched cohort,unavailable,none,clinical authorization and comparable follow-up missing,unsupported
+Detected defects by deterministic and assisted review,evidence.json,defects,six clean,zero false positives,fixed examples,defect classes known,supported
