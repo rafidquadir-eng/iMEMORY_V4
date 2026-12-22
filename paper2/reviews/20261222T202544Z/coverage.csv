@@ -1,0 +1,10 @@
+source,unit,available,evaluated,scope
+light,reference rows,10000,10000,4500 baseline and eleven disjoint 500 control blocks
+light,mid actuator runs,11,11,1000 rows each one device
+mouse,paired mice,40,40,five diets two genotypes four replicates per design cell
+SHARE-seq,library and barcode,unknown,NA,barcode and biological blocks unverified
+10x,nucleus,4881,NA,single library and peak selection unresolved
+CD4,guide by donor by culture,unknown,NA,matched negatives and descriptors unverified
+Parse,donor by lineage,unknown,NA,use clearance and 6 GB summary
+LINCS,line by dose by time,unknown,NA,measured landmarks and vehicle overlap unverified
+JUMP,compound and plate,unknown,NA,upstream corrections and aliases unresolved

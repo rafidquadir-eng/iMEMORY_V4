@@ -1,0 +1,7 @@
+# Distribution shifts and orientation
+
+The physical experiment contrasts one distributional intervention run with a disjoint block of the reference run. One device supplies all data. Run, temporal drift and assignment can be confounded. The forecast uses the scheduled shift and pre-existing reference associations only. An unseen intervention identity can have measurements during normal operation. Neither correlation magnitude nor bootstrap frequency identifies a physical edge.
+
+The primary output-specific star assumes independent actuator roots, no output feedback and no omitted common causes. A second, retrospective graph projects onto the assigned input plus four readouts. GSP uses partial correlations, alpha .01, depth four and three starts. Marginalizing other inputs can induce hidden common causes. Enumerate each full estimated class, first lexicographic arc list for a selected DAG. Twenty reference-row bootstrap fits per input describe stability. Self paths are excluded. These projections need not agree as a single graph.
+
+The IDA approach (https://arxiv.org/abs/0810.4214) estimates possible effects under compatible graphs. We compare restrictions on a common predictive residual. Invariant prediction (https://arxiv.org/abs/1501.01332) tests invariance across environments. We lack comparable independent environments. No novelty or equivalence to either estimator is established. No empirical DCI. The two mouse assays support a different prediction question.

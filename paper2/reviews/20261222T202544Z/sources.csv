@@ -1,0 +1,9 @@
+source,version,terms,local_fit,retention,linking,aggregate,source_url
+Gamella Peters Buehlmann,lt_interventions_standard_v1 2024-04-14,CC BY 4.0,yes,derived,internal disjoint reference blocks,attributed,https://github.com/juangamella/causal-chamber/tree/c2b307036446b8d3ca173e9f41ff465b7111819a/datasets/lt_interventions_standard_v1
+Martin INRA,CCA 1.2.2 2023-09-05,GPL >=2 package includes dataset,internal benchmark,derived,published order only,attributed statistics,https://github.com/cran/CCA/tree/969734bb9dda03fff4ef38443aec869165ca6d59
+SHARE-seq,GSE140203,unresolved,no,metadata,no,no,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140203
+10x E18 mouse brain,ARC 1.0.0,CC BY 4.0,not qualified,metadata,no,no,https://www.10xgenomics.com/datasets/fresh-embryonic-e-18-mouse-brain-5-k-1-standard-1-0-0
+CD4,portal v1,MIT listed,hold,metadata,no,no,https://virtualcellmodels.cziscience.com/dataset/genome-scale-tcell-perturb-seq
+Parse,10M,CC BY-NC 4.0,hold,metadata,no,no,https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/
+LINCS,GSE92742 and GSE70138,third party unresolved,hold,metadata,no,no,https://clue.io/connectopedia/guide_to_geo_l1000_data
+JUMP,cpg0016,core CC0,hold,metadata,no,no,https://registry.opendata.aws/cellpainting-gallery/

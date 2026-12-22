@@ -1,0 +1,8 @@
+premise,physical,mouse,reason
+single latent target,unverified,unverified,one assigned actuator is not a verified latent mechanism
+full latent coverage,unverified,unverified,latent universe unknown
+sufficient samples,unverified,unverified,limited independent groups
+support interior,unverified,unverified,discrete assignments
+full rank polynomial mixing,unverified,unverified,no validated mixing
+linear interventional faithfulness,unverified,unverified,cancellations possible
+edge conditional dependence,unverified,unverified,paths do not establish direct edges

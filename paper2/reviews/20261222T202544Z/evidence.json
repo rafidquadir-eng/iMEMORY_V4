@@ -1,0 +1,86 @@
+{
+  "source_revision": "45681a8459ec7d6849f4010ebf462c1b84633ed4",
+  "protocol_revision": "1231cec912f2967eb70cbaf35b08f079c10102b6",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "WP06–09 · Intervention prediction and paired development data",
+  "rerun": "export OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=42\nd=$PWD/reviews/20261222T202544Z\nout=$(mktemp -d)\ncd \"$out\"\ncurl -fsSL --max-filesize 4000000 https://causalchamber.s3.eu-central-1.amazonaws.com/downloadables/lt_interventions_standard_v1.zip -o light.zip\nmkdir mouse\nfor f in diet genotype gene lipid\ndo\n  curl -fsSL --max-filesize 200000 \"https://raw.githubusercontent.com/mvlearn/mvlearn/003dccea563926fca5d957f5bbf39c1494acfe94/mvlearn/datasets/nutrimouse/$f.csv\" -o \"mouse/$f.csv\"\ndone\npython \"$d/light.py\" light.zip physical\npython \"$d/uncertainty.py\" light.zip projected\npython \"$d/paired.py\" mouse paired\npython \"$d/confirm.py\" light.zip mouse\npython -m pytest -q -p no:cacheprovider \"$d/test_aggregate.py\"",
+  "missing": {
+    "reference": {
+      "estimate": null,
+      "reason": "CUDA runtime, component clearance and eligible paired sequencing data needed"
+    },
+    "joint": {
+      "estimate": null,
+      "reason": "No jointly qualified atlas"
+    },
+    "cell_distribution": {
+      "estimate": null,
+      "reason": "No independent single-cell intervention groups"
+    }
+  },
+  "evidence": {
+    "gate": {
+      "status": "partial",
+      "analysis": "locked physical",
+      "unit": "actuator",
+      "seed": 81,
+      "split": "leave one actuator out",
+      "comparator": "same ridge",
+      "effect": 0.03206655669,
+      "direction": "higher",
+      "uncertainty": "range [-.0072271,.2164793]",
+      "limitation": "single device and degenerate masks",
+      "output": "paired_effects.csv",
+      "reviewer_verdict": "supported"
+    },
+    "projection": {
+      "status": "partial",
+      "analysis": "post hoc physical",
+      "unit": "actuator",
+      "seed": 81,
+      "split": "same runs",
+      "comparator": "same ridge",
+      "effect": 0.8332276305,
+      "direction": "higher",
+      "uncertainty": "range [-.0072271,7.0500121]",
+      "limitation": "selected after scoring",
+      "output": "heldout_scores.csv",
+      "reviewer_verdict": "supported"
+    },
+    "paired": {
+      "status": "partial",
+      "analysis": "paired development",
+      "unit": "diet",
+      "seed": "909-913",
+      "split": "leave one diet out",
+      "comparator": "within genotype and diet",
+      "effect": -1.21333038,
+      "direction": "lower",
+      "uncertainty": "range [-3.329,2.592]",
+      "limitation": "five diets",
+      "output": "batch_controls.csv",
+      "reviewer_verdict": "supported"
+    },
+    "reference": {
+      "status": "blocked",
+      "analysis": "reference",
+      "unit": "paired cell",
+      "seed": null,
+      "split": "unavailable",
+      "comparator": "CCA",
+      "effect": null,
+      "direction": "unknown",
+      "uncertainty": "unavailable",
+      "limitation": "runtime and data",
+      "output": "reference_reproduction.md",
+      "reviewer_verdict": "unsupported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T143455Z/CHECKPOINT.md",
+    "reviews/20261222T151502Z/CHECKPOINT.md",
+    "reviews/20261222T201621Z/CHECKPOINT.md",
+    "reviews/20261222T202306Z/CHECKPOINT.md"
+  ]
+}
