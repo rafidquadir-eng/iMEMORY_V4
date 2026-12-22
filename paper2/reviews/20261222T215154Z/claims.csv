@@ -1,0 +1,5 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Object integrity,evidence.json,receipt,owner receipt,match,exact digest,no database semantics,supported
+Historical V4 inference reconstructed,evidence.json,lineage,reference export,unknown,none,unverified runtime provenance,unsupported
+Translational or externally validated methods claim,evidence.json,paper,independent replication,unavailable,descriptive,no external validation,unsupported
+Repeat draft build,evidence.json,build,first build,identical,automated checks,human page review outstanding,supported

@@ -1,0 +1,8 @@
+dimension,decision,basis,next_step
+archive integrity,passed,complete private read-only receipt,retain privately
+historic construction,unresolved,configuration and preprocessing implementations unavailable,obtain pinned build manifest
+feature compatibility,partial,synthetic routing only,verify transforms and order with a lawful reference pair
+training exposure,unresolved,index-level validation and previously exposed export,verify pretraining boundaries
+checkpoint lineage,unresolved,V3 import versus V4 extraction and no verified state provenance,obtain execution environment and state provenance
+independent V4 evaluation,blocked,no validated historical pipeline,establish leakage-safe split before learning
+lawful reuse,unresolved,inventory approval only,obtain rights and separate scope before further inspection

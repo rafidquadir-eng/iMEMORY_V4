@@ -1,0 +1,114 @@
+{
+  "source_revision": "e025471034ef2b3e4c81ec5516402ffd4e48903f",
+  "protocol_revision": "1231cec912f2967eb70cbaf35b08f079c10102b6",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "WP01 and WP11 · Integrated translational review",
+  "rerun": "export PYTHONHASHSEED=42 OPENBLAS_NUM_THREADS=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1\nsha256sum --quiet -c BASELINE.sha256\nfor d in reviews/*; do (cd \"$d\" && sha256sum --quiet -c SHA256SUMS) || exit 1; done\npython src/check_review_index.py reviews/20261222T215154Z/INDEX.csv\npython -m pytest -p no:cacheprovider -q tests reviews/20261222T202544Z/test_aggregate.py reviews/20261222T202835Z/test_contract.py reviews/20261222T202835Z/fault_review.py reviews/20261222T215154Z/test_reconciliation.py\npython reviews/20261222T215154Z/historical.py\npython reviews/20261222T201621Z/gate.py\npython reviews/20261222T142846Z/routing.py | cmp - reviews/20261222T142846Z/routing_checks.csv\nfor n in policy_exact views_review\ndo\n  python reviews/20261222T151502Z/checks/$n.py | cmp - reviews/20261222T151502Z/supplement/$n.csv\ndone",
+  "missing": {
+    "clinical_effect": {
+      "estimate": null,
+      "reason": "Clinical hold"
+    },
+    "reference_APOLLO": {
+      "estimate": null,
+      "reason": "Runtime and compatible reference data unresolved"
+    },
+    "transfer": {
+      "estimate": null,
+      "reason": "No verified input and state lineage"
+    },
+    "five_run": {
+      "estimate": null,
+      "reason": "Incomplete command support"
+    },
+    "private_artifacts": {
+      "estimate": null,
+      "reason": "Withheld by scope"
+    }
+  },
+  "evidence": {
+    "receipt": {
+      "status": "complete",
+      "analysis": "private integrity",
+      "unit": "object",
+      "seed": null,
+      "split": "header-only inventory",
+      "comparator": "owner receipt",
+      "effect": "verified",
+      "direction": "match",
+      "uncertainty": "exact digest",
+      "limitation": "no database semantics",
+      "output": "model_eligibility.csv",
+      "reviewer_verdict": "supported"
+    },
+    "lineage": {
+      "status": "blocked",
+      "analysis": "source review",
+      "unit": "pipeline",
+      "seed": null,
+      "split": "synthetic only",
+      "comparator": "reference export",
+      "effect": null,
+      "direction": "unknown",
+      "uncertainty": "none",
+      "limitation": "unverified runtime provenance",
+      "output": "model_eligibility.csv",
+      "reviewer_verdict": "unsupported"
+    },
+    "paper": {
+      "status": "partial",
+      "analysis": "scientific review",
+      "unit": "independent setting",
+      "seed": null,
+      "split": "limited public benchmarks",
+      "comparator": "independent replication",
+      "effect": null,
+      "direction": "unavailable",
+      "uncertainty": "descriptive",
+      "limitation": "no external validation",
+      "output": "INDEX.csv",
+      "reviewer_verdict": "unsupported"
+    },
+    "build": {
+      "status": "partial",
+      "analysis": "private QA",
+      "unit": "page",
+      "seed": null,
+      "split": "two builds",
+      "comparator": "first build",
+      "effect": 9,
+      "direction": "identical",
+      "uncertainty": "automated checks",
+      "limitation": "human page review outstanding",
+      "output": "qa.txt",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T142846Z/CHECKPOINT.md",
+    "reviews/20261222T142917Z/CHECKPOINT.md",
+    "reviews/20261222T142850Z/CHECKPOINT.md",
+    "reviews/20261222T143103Z/CHECKPOINT.md",
+    "reviews/20261222T143549Z/CHECKPOINT.md",
+    "reviews/20261222T143453Z/CHECKPOINT.md",
+    "reviews/20261222T143455Z/CHECKPOINT.md",
+    "reviews/20261222T143835Z/CHECKPOINT.md",
+    "reviews/20261222T143841Z/CHECKPOINT.md",
+    "reviews/20261222T143842Z/CHECKPOINT.md",
+    "reviews/20261222T144608Z/CHECKPOINT.md",
+    "reviews/20261222T151502Z/CHECKPOINT.md",
+    "reviews/20261222T193814Z/CHECKPOINT.md",
+    "reviews/20261222T201621Z/CHECKPOINT.md",
+    "reviews/20261222T202306Z/CHECKPOINT.md",
+    "reviews/20261222T202544Z/CHECKPOINT.md",
+    "reviews/20261222T202835Z/CHECKPOINT.md",
+    "reviews/20261222T203319Z/CHECKPOINT.md",
+    "reviews/20261222T203502Z/CHECKPOINT.md",
+    "reviews/20261222T203615Z/CHECKPOINT.md"
+  ],
+  "historical_suite": {
+    "revision": "57ee39e0c7d200e2bcbeb8ca8951c3bd6e0c2ac2",
+    "reason": "Historical assertions resolve inputs through the matching board. Six fail against relocated review paths. All seven pass at the pinned revision."
+  }
+}

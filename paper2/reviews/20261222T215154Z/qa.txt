@@ -1,0 +1,6 @@
+sha256sum --quiet -c BASELINE.sha256 passed
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -p no:cacheprovider -q tests reviews/20261222T144608Z/test_checkpoint.py passed 31 checks
+Pre-integration 31 historical public checks, three empirical table tests, eight mock contracts and one checklist passed. Six additional reconciliation checks passed in isolation.
+Private prior suites passed six and five tests. Two new builds matched PDF, extracted text, metrics and vector figures. Nine 200 DPI page pairs matched with automated bounds and overlap checks. Four-page supplement extracted text matched. No manual visual approval.
+Pre-existing private launcher manifest discrepancy remains isolated. No changes to frozen sources. No H100 device was exposed. No training on controlled data.
+Final validation passed 42 current tests plus 7 historical tests at the original board revision. Six historical lookups failed when run directly with the new board. No tests changed. Both indices verified.
