@@ -1,0 +1,46 @@
+{
+  "wp": "WP01",
+  "status": "partial",
+  "source_revision": "1dabadbcf216d5838069ecdd98183ec697e82081",
+  "protocol_revision": null,
+  "source_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "environment": "Python 3.12.3 CPU, direct pins results/paper2/versions.txt",
+  "scope": "V4 provenance and synthetic routing",
+  "remaining": "Recover configuration, raw reuse permission, checkpoint lineage and study boundaries before inductive testing.",
+  "rerun": "python reviews/20261222T142846Z/routing.py",
+  "missing": {
+    "encoder_delta": "No verified runtime configuration or parameters."
+  },
+  "evidence": {
+    "route": {
+      "status": "partial",
+      "analysis": "synthetic audit",
+      "unit": "node type",
+      "seed": null,
+      "split": "fixed graph",
+      "model": "two residual steps",
+      "comparator": "unchanged input",
+      "effect": 5,
+      "direction": "nonzero",
+      "uncertainty": "deterministic",
+      "limitation": "Union of potential edges only",
+      "output": "routing_checks.csv",
+      "verdict": "supported"
+    },
+    "lineage": {
+      "status": "partial",
+      "analysis": "provenance",
+      "unit": "study",
+      "seed": 42,
+      "split": "graph indices",
+      "model": "training script",
+      "comparator": "study isolation",
+      "effect": null,
+      "direction": "unresolved",
+      "uncertainty": "unavailable",
+      "limitation": "Dependencies and training population unresolved",
+      "output": "provenance.csv",
+      "verdict": "unsupported"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed 38 entries
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -p no:cacheprovider tests passed 24 upstream checks
+Exit 2 reviewed. Python patch version alone differed. Exact keyed CSV comparisons and finite checks passed. Normal equations verified nine ridge scores at 1e-10. Direct distances verified 441 sampled predictions. No page review required.

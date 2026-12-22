@@ -1,0 +1,9 @@
+name,expected,observed,comparison,tolerance,discrepancy,resolution
+folds.csv,45x9,45x9,exact,0,none,matched
+overlap.csv,9x4,9x4,exact,0,none,matched
+scores.csv,27x5,27x5,exact,0,none,matched
+summary.csv,9x6,9x6,exact,0,none,matched
+qc.json,5 keys,5 keys,exact,0,none,matched
+family_null.csv,2x7,2x7,exact,0,none,matched
+paired_deltas.csv,6x8,6x8,exact,0,none,matched
+setup.json,12 keys,12 keys,versions_only,0,Python 3.12.14 to 3.12.3,retain local versions

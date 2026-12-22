@@ -13,9 +13,9 @@
   "continuation": {"runbook":"WP01-WP11.md","instructions":"AGENT_PROMPT.md","checked_through":"f539a88c1220828fad8e4fa4901d6d62f15619e8"},
   "next_session": [
     {"id":"00","work":"Review prior local work and checkpoint eligible new findings","status":"complete","review":"reviews/20261222T102807Z/CHECKPOINT.md","independent_review":"reviews/20261222T103808Z/CHECKPOINT.md"},
-    {"id":"01","work":"Read-only provenance checks","status":"pending"},
-    {"id":"02","work":"Independent replay on second host","status":"pending"},
-    {"id":"03","work":"Independent causal and comparator audit","status":"pending"},
+    {"id":"01","work":"Read-only provenance checks","status":"partial","review":"reviews/20261222T142846Z/CHECKPOINT.md"},
+    {"id":"02","work":"Independent replay on second host","status":"reproduced","review":"reviews/20261222T142917Z/CHECKPOINT.md"},
+    {"id":"03","work":"Independent causal and comparator audit","status":"reproduced","review":"reviews/20261222T142850Z/CHECKPOINT.md"},
     {"id":"04","work":"Lock extension protocol and resources","status":"pending"},
     {"id":"05","work":"Group-aware sensitivity and conditional inductive benchmark","status":"pending"},
     {"id":"06","work":"Graph stress tests and held-out setting evaluation","status":"pending"},

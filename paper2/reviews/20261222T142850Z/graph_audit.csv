@@ -1,0 +1,7 @@
+alpha,reference,n,learned,compelled,matches,precision,recall,skeleton_shd,unresolved
+0.001,edges.csv,853,6,0,6,1,0.3529411765,11,6
+0.001,edges_full.csv,853,6,0,6,1,0.3,14,6
+0.01,edges.csv,853,7,0,7,1,0.4117647059,10,7
+0.01,edges_full.csv,853,7,0,7,1,0.35,13,7
+0.05,edges.csv,853,7,0,7,1,0.4117647059,10,7
+0.05,edges_full.csv,853,7,0,7,1,0.35,13,7

@@ -1,0 +1,67 @@
+{
+  "wp": "WP02",
+  "status": "reproduced",
+  "source_revision": "1dabadbcf216d5838069ecdd98183ec697e82081",
+  "protocol_revision": null,
+  "source_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "environment": "Python 3.12.3 CPU, direct pins results/paper2/versions.txt",
+  "scope": "Frozen archive probe replay",
+  "remaining": "none",
+  "rerun": "python src/replay_wp.py 02 \"$NEW_OUTPUT\" --v4-git \"$V4_GIT\"",
+  "missing": {},
+  "evidence": {
+    "excess": {
+      "status": "reproduced",
+      "analysis": "replay of post hoc diagnostic",
+      "unit": "one export",
+      "seed": [
+        42,
+        43,
+        44
+      ],
+      "split": "five pooled folds",
+      "model": "ridge and nearest",
+      "comparator": "majority",
+      "effect": {
+        "family_ridge": [
+          0.417334,
+          0.414718,
+          0.419692
+        ],
+        "family_nearest": [
+          0.494663,
+          0.490563,
+          0.497495
+        ],
+        "connected_ridge": [
+          0.331282,
+          0.321071,
+          0.344882
+        ],
+        "connected_nearest": [
+          0.50343,
+          0.485252,
+          0.514366
+        ]
+      },
+      "direction": "positive",
+      "uncertainty": "mean, minimum, maximum",
+      "limitation": "Prior encoder exposure",
+      "output": "replay_comparison.csv",
+      "verdict": "supported"
+    }
+  },
+  "input_revision": "1e4771327e8526b083d658845e700addc8a2c82e",
+  "checks": {
+    "duplicate_vectors_with_multiple_labels": 66,
+    "duplicate_vectors_with_multiple_families": 80,
+    "component_rounding_unique": {
+      "6": 34030,
+      "5": 32221,
+      "4": 31999,
+      "3": 31965
+    },
+    "ridge_oof_replays": 9,
+    "nearest_predictions_checked": 441
+  }
+}

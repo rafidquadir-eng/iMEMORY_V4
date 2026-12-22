@@ -1,0 +1,11 @@
+criterion,source,observed,remaining,WP05
+code,scripts at 1e4771327e8526b083d658845e700addc8a2c82e,Four public blobs matched,External config and normalization modules unverified,Static review only
+exact_inputs,authorized inventory receipt,No matching regular file,Source graph lineage unavailable,Block B
+feature_alignment,graph_builder_lmdb_three_tier_v3.py 311-556 1012-1135 1238-1447,Per-sample finite replacement and z-score capped at +/-5 with +/-3 embedding scale and means over module members,Accession-specific mapping and coverage plus differences in cell scaling,Block B
+graph_shortcuts,graph_builder_lmdb_three_tier_v3.py 364-429 566-931,Disease label can set a sink feature and seven modality inputs lack a directed route to available modules,Actual edge filter and graph population unknown,Audit proxies before B
+encoder,hetero_encoder_v4.py 220-343,Optional gene centering then type projections to 256 and two residual mean GraphSAGE layers with module mean before pre-message gene fallback and normalized 128 output,No attention layer in shown readout and centering population unknown,No independent encoder claim
+training,phase2_v4_train.py 44-49 153-224 287-369,V3 import and single-graph weighted cross-entropy plus conditional pathway term and best validation macro F1,Class weight cancels under single-item mean reduction and failures may skip graphs,No training replication
+encoder_replay,step1_extract_v4.py 11-107,V4 import with clean-key filter and class caps in database traversal order,Training import differs and actual runtime not verified,Block B
+independent_partitions,phase2_v4_train.py 156-200,Seed 42 validation by graph index within class with replacement for shortages,No study boundary before encoder fitting,Track A descriptive only
+lawful_reuse,source audit,Public code accessible,Reuse rights for required raw inputs unverified,Block B
+synthetic,routing.py,Fixed union of eight possible relations using two scalar residual mean updates,No fitted encoder or runtime edge guarantees,Reachability only

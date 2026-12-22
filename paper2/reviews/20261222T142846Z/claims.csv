@@ -1,0 +1,3 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Five scalar input types reached the module pool,evidence.json,route,unchanged input,nonzero,deterministic,Union of potential edges only,supported
+Independent encoder evaluation established,evidence.json,lineage,study isolation,unresolved,unavailable,Dependencies and training population unresolved,unsupported

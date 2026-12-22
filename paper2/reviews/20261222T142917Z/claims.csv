@@ -1,0 +1,2 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Mean and range of additional macro F1 drop relative to majority,evidence.json,excess,majority,positive,"mean, minimum, maximum",Prior encoder exposure,supported

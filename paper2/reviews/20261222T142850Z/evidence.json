@@ -1,0 +1,96 @@
+{
+  "wp": "WP03",
+  "status": "reproduced",
+  "source_revision": "1dabadbcf216d5838069ecdd98183ec697e82081",
+  "protocol_revision": null,
+  "source_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "environment": "Python 3.12.3 CPU, direct pins results/paper2/versions.txt",
+  "scope": "Sachs and paired-view source replay",
+  "remaining": "Distinct conditions and independent units are needed for external validation.",
+  "rerun": "python src/replay_wp.py 03 \"$NEW_OUTPUT\" --fetch-sachs",
+  "missing": {},
+  "evidence": {
+    "skeleton": {
+      "status": "reproduced",
+      "analysis": "replay",
+      "unit": "adjacency",
+      "seed": 42,
+      "split": "853 logged measurements",
+      "model": "GSP .01",
+      "comparator": "17 and 20 reference links",
+      "effect": 7,
+      "direction": "match",
+      "uncertainty": "100 row bootstraps",
+      "limitation": "No donor independence or direction",
+      "output": "graph_audit.csv",
+      "verdict": "supported"
+    },
+    "score": {
+      "status": "reproduced",
+      "analysis": "replay and post hoc",
+      "unit": "code",
+      "seed": null,
+      "split": "1800 control and 3600 coded",
+      "model": "uniform root mixture",
+      "comparator": "marginal and conditional",
+      "effect": [
+        1,
+        4,
+        0
+      ],
+      "direction": "positive gain",
+      "uncertainty": "descriptive only",
+      "limitation": "Coarse codes and target supplied",
+      "output": "comparator_audit.csv",
+      "verdict": "supported"
+    },
+    "dci": {
+      "status": "reproduced",
+      "analysis": "simulation",
+      "unit": "seed",
+      "seed": "42-91",
+      "split": "50 runs at each size",
+      "model": "DCI",
+      "comparator": "unchanged chain",
+      "effect": [
+        0,
+        0
+      ],
+      "direction": "no calls",
+      "uncertainty": "finite counts",
+      "limitation": "Does not imply zero risk",
+      "output": "simulation_audit.csv",
+      "verdict": "supported"
+    },
+    "cca": {
+      "status": "reproduced",
+      "analysis": "simulation",
+      "unit": "seed",
+      "seed": "42-61",
+      "split": "fit, calibration and test disjoint",
+      "model": "regularized CCA",
+      "comparator": "derangement",
+      "effect": [
+        0.243265,
+        0.571166,
+        0.664382
+      ],
+      "direction": "higher",
+      "uncertainty": "20 seed means per size",
+      "limitation": "Known dimensions",
+      "output": "simulation_audit.csv",
+      "verdict": "supported"
+    }
+  },
+  "exact_outputs": [
+    "results/paper2/gsp_edges.csv",
+    "results/paper2/gsp_summary.csv",
+    "results/paper2/dci.csv",
+    "results/paper2/intervention.csv",
+    "results/paper2/conditional_check.csv",
+    "results/paper2/paired/benchmark.csv",
+    "data_public/sachs/edges.csv",
+    "data_public/sachs/edges_full.csv",
+    "data_public/sachs/manifest.json"
+  ]
+}

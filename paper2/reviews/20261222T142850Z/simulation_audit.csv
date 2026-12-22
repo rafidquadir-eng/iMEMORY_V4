@@ -1,0 +1,8 @@
+n,changed,runs,hit,called,extras,design,fit_pairs,paired,shuffled
+50,False,50,0,0,0,DCI,,,
+50,True,50,28,29,1,DCI,,,
+500,False,50,0,0,0,DCI,,,
+500,True,50,50,50,0,DCI,,,
+,,20,,,,CCA,8,0.5727378282,0.3294730751
+,,20,,,,CCA,32,0.8192401214,0.2480739466
+,,20,,,,CCA,256,0.883881417,0.219499419

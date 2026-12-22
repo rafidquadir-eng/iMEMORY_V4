@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed 38 entries
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -p no:cacheprovider tests passed 24 upstream checks
+Nine exact outputs. Four pinned sources passed. Independent forest score tolerance 1e-10. Synthetic normalization and invalid graph tests passed. No page review required.
