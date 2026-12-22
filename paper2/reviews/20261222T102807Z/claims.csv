@@ -1,0 +1,2 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Learned probe drops exceed majority drops,evidence.json,excess,majority,positive,seed range only,Reused corpus and prior exposure,supported

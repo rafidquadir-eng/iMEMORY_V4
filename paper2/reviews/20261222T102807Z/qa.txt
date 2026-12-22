@@ -1,0 +1,3 @@
+sha256sum --strict --status -c BASELINE.sha256 passed 38 entries
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -p no:cacheprovider -q tests/test_public_review.py passed 11
+Private paired reconstruction passed six supplemental tests. No source replay or visual check claimed here.

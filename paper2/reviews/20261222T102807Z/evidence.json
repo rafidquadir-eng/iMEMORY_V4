@@ -1,0 +1,56 @@
+{
+  "source_revision": "49b4ab6a244c98021700bd99cdcc1d76e79ce8f1",
+  "environment": "Python 3.12.3, CPU, direct pins in results/paper2/versions.txt",
+  "input_manifest_sha256": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "outputs": {
+    "contrast.py": "d1e334bfe82107e39b902694c239bdfdc6143f3cbc40109dfce603e25382fa84"
+  },
+  "results": {
+    "excess": {
+      "status": "reproduced",
+      "analysis": "post hoc",
+      "seed": [
+        42,
+        43,
+        44
+      ],
+      "unit": "one frozen export",
+      "split": "row minus grouped within seed",
+      "effect": {
+        "family": {
+          "ridge": [
+            0.417334,
+            0.414718,
+            0.419692
+          ],
+          "nearest": [
+            0.494663,
+            0.490563,
+            0.497495
+          ]
+        },
+        "connected": {
+          "ridge": [
+            0.331282,
+            0.321071,
+            0.344882
+          ],
+          "nearest": [
+            0.50343,
+            0.485252,
+            0.514366
+          ]
+        }
+      },
+      "order": [
+        "mean",
+        "minimum",
+        "maximum"
+      ],
+      "uncertainty": "seed range only",
+      "verdict": "supported",
+      "source": "results/paper2/probe/scores.csv",
+      "sha256": "0c2e5940da6cf53683ec0986b5451f915c3eb9d1f97ab96378eb84700da92b3b"
+    }
+  }
+}
