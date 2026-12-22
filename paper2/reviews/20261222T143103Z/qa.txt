@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed 38 entries
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -p no:cacheprovider tests passed 24 upstream checks
+Development and evaluation ranges are disjoint. All six original classes retained. Check assignment overlap again at fit time. No visual outputs.

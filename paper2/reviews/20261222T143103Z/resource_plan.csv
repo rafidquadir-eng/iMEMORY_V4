@@ -1,0 +1,4 @@
+task,pilot_s,peak_KiB,scratch_KiB,projection
+WP02,225.34,442236,84,one similar distance pass for WP05 plus resampling
+WP03,9.02,261344,396,small CPU fixtures with separate development timing
+extensions,NA,NA,NA,time development before scaling by evaluation units and stop at 90 percent of configured limits

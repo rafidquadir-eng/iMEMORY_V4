@@ -1,0 +1,7 @@
+scope,excluded,reason
+V4 frozen,0,retain all 45670 rows
+V4 inductive,all,source lineage and training boundary unavailable
+Sachs external,all,no untouched verified conditions
+External atlases,all pending review,no qualifying locked subset yet
+APOLLO,reference run pending rights,license and runtime unresolved
+Clinical,all,out of scope

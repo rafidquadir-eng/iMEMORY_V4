@@ -1,0 +1,29 @@
+{
+  "wp": "WP04",
+  "status": "complete",
+  "source_revision": "3a15187de85aaf3bfd989f350c644238ea7a1313",
+  "protocol_revision": null,
+  "source_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "environment": "Python 3.12.3 CPU, direct pins results/paper2/versions.txt",
+  "scope": "Extension protocol lock",
+  "remaining": "none",
+  "rerun": "python -m json.tool reviews/20261222T143103Z/protocol.json >/dev/null",
+  "missing": {},
+  "evidence": {
+    "lock": {
+      "status": "complete",
+      "analysis": "design",
+      "unit": "seed",
+      "seed": null,
+      "split": "separate development and evaluation",
+      "model": "prespecified",
+      "comparator": "listed controls",
+      "effect": null,
+      "direction": "planned",
+      "uncertainty": "paired MCSE",
+      "limitation": "No outcome claim",
+      "output": "protocol.json",
+      "verdict": "supported"
+    }
+  }
+}

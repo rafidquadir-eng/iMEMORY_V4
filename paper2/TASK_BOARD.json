@@ -16,7 +16,7 @@
     {"id":"01","work":"Read-only provenance checks","status":"partial","review":"reviews/20261222T142846Z/CHECKPOINT.md"},
     {"id":"02","work":"Independent replay on second host","status":"reproduced","review":"reviews/20261222T142917Z/CHECKPOINT.md"},
     {"id":"03","work":"Independent causal and comparator audit","status":"reproduced","review":"reviews/20261222T142850Z/CHECKPOINT.md"},
-    {"id":"04","work":"Lock extension protocol and resources","status":"pending"},
+    {"id":"04","work":"Lock extension protocol and resources","status":"complete","review":"reviews/20261222T143103Z/CHECKPOINT.md"},
     {"id":"05","work":"Group-aware sensitivity and conditional inductive benchmark","status":"pending"},
     {"id":"06","work":"Graph stress tests and held-out setting evaluation","status":"pending"},
     {"id":"07","work":"Data terms, feasibility and split inventory","status":"pending"},
