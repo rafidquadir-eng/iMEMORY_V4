@@ -1,0 +1,3 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Profile dimensions reproduced,evidence.json,gct,plan,match,exact,selection,supported
+Structure earned more scaffold-excluded top hits,evidence.json,alt,morphology,positive,fractional ties,annotation exposure,supported

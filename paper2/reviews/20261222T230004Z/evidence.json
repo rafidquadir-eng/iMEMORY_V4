@@ -1,0 +1,68 @@
+{
+  "source_revision": "284113aaa2e5cfcbab6ced9b08281fc65e9faa5f",
+  "protocol_revision": null,
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "C0–C1 · Development replay and prospective limits",
+  "rerun": "python -B src/run_cycle_checks.py\np=$PWD\ncd \"${PRIVATE_RUN:?}\"\nfor f in linfo plates jump_replay development cohort design\ndo\n  python \"$p/src/$f.py\"\ndone\n(cd inputs && sha256sum -c \"$p/reviews/20261222T230004Z/input_hashes.csv\")",
+  "missing": {
+    "Broad": {
+      "estimate": null,
+      "reason": "terms"
+    },
+    "confirmation": {
+      "estimate": null,
+      "reason": "no independent label holder or powered sample"
+    }
+  },
+  "evidence": {
+    "gct": {
+      "status": "reproduced",
+      "analysis": "development",
+      "unit": "profile",
+      "seed": null,
+      "split": "filtered",
+      "comparator": "plan",
+      "effect": [
+        6149,
+        2318,
+        1711
+      ],
+      "direction": "match",
+      "uncertainty": "exact",
+      "limitation": "selection",
+      "output": "pilot_controls.csv",
+      "reviewer_verdict": "supported"
+    },
+    "alt": {
+      "status": "complete",
+      "analysis": "development",
+      "unit": "profile",
+      "seed": null,
+      "split": "filtered",
+      "comparator": "morphology",
+      "effect": [
+        68.5,
+        47
+      ],
+      "direction": "positive",
+      "uncertainty": "fractional ties",
+      "limitation": "annotation exposure",
+      "output": "pilot_retrieval.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T215154Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/cohort.py": "2b7fb82de767ee91270a0e937ebf6840886024e6ee4ea104a3691ac4c2389566",
+    "src/design.py": "bea4e7c2cd6be9a6ad1c587120bdadede87667839bc64dd44ec736ed31207965",
+    "src/development.py": "527a361b2645da99c13d49f416e48faeb74f2f83563d9ffb58eb4c1262bac560",
+    "src/jump_replay.py": "04c6953b0f7733251dbce45cb7c2b30dd72277a3bcd3bd2bd95f85d658cf5e37",
+    "src/linfo.py": "5400e16874e71b284ca4a228705fb0896b0b78bfae3ae73360e4dc85887c1831",
+    "src/plates.py": "83f3f0e78571ceabeedcaa69b8364eeed51dfca2cf9777e97d1204d4caf876d8",
+    "src/run_cycle_checks.py": "ea1f1d71844878d8b25c5cb413799ab093258f52801355ddb84d4e4696084842",
+    "tests/test_cycle.py": "9e8cb0d8803b4cb33eb6cbb61482fbecc8d4a172492002210ff40cfd503be706"
+  }
+}
