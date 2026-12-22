@@ -27,5 +27,6 @@
   ],
   "clinical_work": "deferred",
   "release_approved": false,
-  "final_review": "reviews/20261222T144608Z/INDEX.csv"
+  "final_review": "reviews/20261222T144608Z/INDEX.csv",
+  "post_hoc_review": "reviews/20261222T151502Z/CHECKPOINT.md"
 }

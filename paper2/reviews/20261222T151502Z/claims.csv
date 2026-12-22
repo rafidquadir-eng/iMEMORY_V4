@@ -1,0 +1,10 @@
+claim,evidence,row_key,comparator,direction,uncertainty,limitation,verdict
+Equal family weighting shrinks the family split gap,supplement/ridge_weight.csv,family/row_minus_family_weighted_drop,row weights,smaller,paired component percentile interval,conditional on fits and folds,supported
+Equal family weighting shrinks the linked split gap,supplement/ridge_weight.csv,connected/row_minus_family_weighted_drop,row weights,smaller,paired component percentile interval,conditional on fits and folds,supported
+Shared batch increases relative cross-view performance,supplement/views_review.csv,batch_minus_base/x_to_y,base,higher,paired seed MCSE,simulated target variance changes,supported
+Shared batch worsens absolute prediction error,supplement/views_review.csv,batch_minus_base/forecast_mse,base,higher,paired seed MCSE,synthetic scale,supported
+Shared batch worsens intended latent recovery,supplement/views_review.csv,batch_minus_base/latent_z,base,lower,paired seed MCSE,regularized CCA simulation,supported
+Information improves expected Brier area under matched likelihood,supplement/policy_exact.csv,matched/information,random,lower,exhaustive expectation,fixed synthetic generator,supported
+Information improves expected Brier area under misspecification,supplement/policy_exact.csv,misspecified/information,random,lower,exhaustive expectation,fixed synthetic generator,supported
+Three adaptive methods yield equal Brier areas,supplement/policy_exact.csv,both/information,variance and weighted,equal,exhaustive expectation,fixed policy pool and tie rule,supported
+APOLLO v0 archive metadata specifies CC BY 4.0,evidence.json,apollo,WP09 metadata,license located,record check,archive scope only,supported

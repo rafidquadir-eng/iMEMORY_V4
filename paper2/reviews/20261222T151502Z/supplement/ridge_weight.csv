@@ -1,0 +1,7 @@
+split,contrast,estimate,low,high,valid_draws,invalid_draws
+family,row_drop,0.4330119434,0.1928368978,0.4808919281,2000,0
+family,family_weighted_drop,0.0427747481,0.0275011688,0.0590501951,2000,0
+family,row_minus_family_weighted_drop,0.3902371954,0.1531311675,0.4363564116,2000,0
+connected,row_drop,0.3457135658,0.1258193511,0.4240788852,2000,0
+connected,family_weighted_drop,0.0292976316,0.0061214048,0.0499394650,2000,0
+connected,row_minus_family_weighted_drop,0.3164159342,0.1006323402,0.3940199271,2000,0

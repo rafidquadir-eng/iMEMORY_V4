@@ -1,0 +1,15 @@
+Base checkout, from paper2
+sha256sum --quiet -c BASELINE.sha256
+PASS 38 entries
+python -B -m pytest -q -p no:cacheprovider tests
+PASS 24 tests, one pytest plugin deprecation warning
+python -B src/check_review_index.py reviews/20261222T144608Z/INDEX.csv
+PASS 11 historical checkpoint directories
+
+Post hoc scripts
+Commands in CHECKPOINT.md. All three CSV outputs reproduced byte for byte.
+WP05 PASS pinned blob hashes, alignment, grouping, class support and two reference ridge estimates with interval endpoints. All 2,000 paired draws retained.
+WP09 PASS nine reconstructed means for base, weak and batch cases within 0.000000501 of rounded prior tables. Paired differences and raw MSE are new.
+WP10 PASS mass conservation and equivalent adaptive actions. Compared 240 choices against original pick() across all reachable histories, two likelihoods and four nonrandom methods. Expected advantage under misspecification reverses the sampled sign.
+Dependencies available for these scripts. No APOLLO execution required. License metadata and archive digest checked separately by coordinator.
+No figures or typeset pages in this checkpoint. Visual review inapplicable.

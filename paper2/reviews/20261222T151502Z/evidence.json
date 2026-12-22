@@ -1,0 +1,91 @@
+{
+  "source_revision": "57ee39e0c7d200e2bcbeb8ca8951c3bd6e0c2ac2",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "networkx": "3.7",
+    "threadpoolctl": "3.6.0"
+  },
+  "ridge": {
+    "status": "reproduced",
+    "analysis": "post hoc",
+    "script": "checks/ridge_weight.py",
+    "output": "supplement/ridge_weight.csv",
+    "public_input_sha256": {
+      "reviews/20261222T143549Z/split.py": "e61f524807ea5a7663e131f43d71de8fca8d821dcfa4dba55354c3d7f3d64579",
+      "reviews/20261222T143549Z/paired_uncertainty.csv": "575f5d55cbee706bacac9b99af25eee7663ad3defba63dcb6c45c36df3b61708",
+      "stage1/metadata_v4.csv": "259569032a58aec4b82679dbf80845bb19fe99c703ab5ea44433fbbcacbfc3ab",
+      "stage1/embeddings_v4.npy": "ea73e77c706524ee0b470ba5f3809d0559737e09ce6c034b42d894dc6e1fc35f"
+    },
+    "independent_unit": "798 linked components as resampling units, biological independence unknown",
+    "seed": {
+      "folds": [
+        42,
+        43,
+        44
+      ],
+      "resampling": 5050
+    },
+    "split_scope": "five folds per seed, row or grouped by family or linked component",
+    "effect": "Macro F1 split gap shrinks by 0.390237 for families and 0.316416 for linked groups under inverse family size scoring",
+    "uncertainty": "2000 paired component draws, fixed fits and folds, 95% percentile intervals",
+    "reviewer_verdict": "supported within stated scope",
+    "export_revision": "1e4771327e8526b083d658845e700addc8a2c82e"
+  },
+  "views": {
+    "status": "reproduced",
+    "analysis": "post hoc",
+    "script": "checks/views_review.py",
+    "output": "supplement/views_review.csv",
+    "public_input_sha256": {
+      "reviews/20261222T143841Z/views.py": "f4bb3e0d433e31eac1d17bf99d73e45867bd0980920297ca4a3a3b614f91c422",
+      "reviews/20261222T143841Z/synthetic_recovery.csv": "4e0c9197871465c5f5f6d547706380f3ca5884480300cd505979059e67ba232b",
+      "reviews/20261222T143841Z/view_metrics.csv": "3176f04658e57ce92bc781690fbab4ceaa164fe4e23f76777d6d55664f6a6fa9"
+    },
+    "independent_unit": "paired simulation seed",
+    "seed": [
+      920,
+      921,
+      922,
+      923,
+      924,
+      925,
+      926,
+      927,
+      928,
+      929
+    ],
+    "split_scope": "200 fit, 100 latent calibration, 200 held out per simulation",
+    "effect": "Batch minus base changes in cross-view R², latent R² and MSE are +0.238042, −0.750505 and +0.213072",
+    "uncertainty": "paired Monte Carlo SE over ten seeds",
+    "reviewer_verdict": "supported within stated scope"
+  },
+  "policy": {
+    "status": "reproduced",
+    "analysis": "post hoc",
+    "script": "checks/policy_exact.py",
+    "output": "supplement/policy_exact.csv",
+    "public_input_sha256": {
+      "reviews/20261222T143842Z/policy.py": "e9c126f6a5734174271a022b16a557fc78e0d2aac7d55a9334b5f9de204f4191",
+      "reviews/20261222T143842Z/policy_comparison.csv": "fddf92aa87b9082ff278601731edb2158e045609f6f57cef4d88647e439347b4"
+    },
+    "independent_unit": "synthetic world with four equiprobable root values",
+    "seed": null,
+    "split_scope": "one initial observation, eight candidates, four acquisitions and four sealed outcomes",
+    "effect": "Information minus random Brier areas −0.004003 and −0.003154 under matched and misspecified likelihoods",
+    "uncertainty": "exact enumeration to numerical precision, no seed or Monte Carlo error",
+    "reviewer_verdict": "supported within stated scope"
+  },
+  "apollo": {
+    "status": "partial",
+    "analysis": "software license metadata",
+    "url": "https://zenodo.org/records/17841315",
+    "release": "APOLLO v0",
+    "license": "CC BY 4.0",
+    "md5": "7863f6756f34aaf84cc88124921bedd6",
+    "sha256": "3d4bd739af96675fce2eb0c005757fcab91cdc0772ea175397c79bb54297814e",
+    "reviewer_verdict": "Coordinator verified archive digest and license listing. Dataset and dependency rights require separate checks."
+  }
+}
