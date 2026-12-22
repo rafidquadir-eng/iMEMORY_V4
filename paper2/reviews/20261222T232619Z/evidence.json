@@ -1,0 +1,73 @@
+{
+  "source_revision": "fefcbeaf13e4c97b8712ad76e67018f8e48d6e5d",
+  "protocol_revision": "fefcbeaf13e4c97b8712ad76e67018f8e48d6e5d",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "Four-phase close · Noncommercial evidence amendment",
+  "rerun": "set -eu\numask 077\nexport OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=42 PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1\nsha256sum -c --strict --quiet BASELINE.sha256\nfor d in reviews/*; do (cd \"$d\" && sha256sum -c --strict --quiet SHA256SUMS); done\nlog=$(mktemp)\npython -B src/run_cycle_checks.py > \"$log\"\npython -B src/check_review_index.py reviews/20261222T232619Z/INDEX.csv\npython -B src/verify_cycle.py \"$log\"\npython -B src/recheck_extension.py board\np=$PWD\ncd \"${PRIVATE_RUN:?}\"\n# Use the prior noncommercial development recipe and a fresh writable cache.\npython \"$p/src/recheck_extension.py\" hub\npython \"$p/src/parse_audit.py\"\npython \"$p/src/parse_eval.py\" check\npython \"$p/src/parse_eval.py\" prepare\nsha256sum internal_*.npz > fitted.sha256\nsha256sum -c fitted.sha256\npython \"$p/src/parse_eval.py\" score\npython \"$p/src/recheck_extension.py\" response",
+  "missing": {
+    "CD14 primary": {
+      "estimate": null,
+      "reason": "one complete block"
+    },
+    "clinical": {
+      "estimate": null,
+      "reason": "no clinical authorization"
+    }
+  },
+  "evidence": {
+    "primary": {
+      "status": "partial",
+      "analysis": "descriptive",
+      "unit": "donor and exposure",
+      "seed": 42,
+      "split": "exact B, double",
+      "comparator": "zero",
+      "effect": 0.005156155163,
+      "direction": "higher",
+      "uncertainty": "2000 crossed fixed-prediction draws [0.00014,0.00878]",
+      "limitation": "eight complete blocks",
+      "output": "parse_metrics.csv",
+      "reviewer_verdict": "supported"
+    },
+    "eligibility": {
+      "status": "failed",
+      "analysis": "eligibility",
+      "unit": "donor",
+      "seed": 42,
+      "split": "exact CD14",
+      "comparator": "three complete blocks",
+      "effect": null,
+      "direction": "unknown",
+      "uncertainty": "not estimable",
+      "limitation": "one block",
+      "output": "parse_flow.csv",
+      "reviewer_verdict": "unsupported"
+    },
+    "sensitivity": {
+      "status": "partial",
+      "analysis": "sensitivity",
+      "unit": "donor and exposure",
+      "seed": 42,
+      "split": "matrix CD14 donor",
+      "comparator": "zero",
+      "effect": -0.006076339785,
+      "direction": "lower",
+      "uncertainty": "2000 crossed draws [-0.01130,-0.00166]",
+      "limitation": "reported totals disagree",
+      "output": "parse_metrics.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T232121Z/CHECKPOINT.md",
+    "reviews/20261222T231642Z/CHECKPOINT.md",
+    "reviews/20261222T230648Z/CHECKPOINT.md",
+    "reviews/20261222T231138Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/parse_audit.py": "dd5398fc6b80f55136613ac5d0ef1b9acde0ed555a26c57680af62fd8cab59d1",
+    "src/parse_eval.py": "830bf1da4ba91a026683aa4bb323e1584cf5421ba7cdd7f8a2e9e1f7dae2e107",
+    "src/recheck_extension.py": "c2c77bea99dd352cb3be2cf6dc1779324a294c1ac0401db13477df55c6ce9910"
+  }
+}

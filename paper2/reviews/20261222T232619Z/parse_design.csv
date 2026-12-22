@@ -1,0 +1,3 @@
+panel,exposure_levels,cell_types,sample_levels,files_with_well_field,median_cells_floor,median_depth_floor,max_discrepancy
+CD14,7,1,84,6,1515,9524907,1409.0
+B,7,1,84,6,836,2753508,213.0

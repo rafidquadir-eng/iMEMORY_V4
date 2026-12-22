@@ -1,0 +1,4 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Mean increased B-cell double-transfer error,evidence.json,primary,zero,higher,"2000 crossed fixed-prediction draws [0.00014,0.00878]",eight complete blocks,supported
+Exact CD14 task eligible,evidence.json,eligibility,three complete blocks,unknown,not estimable,one block,unsupported
+Lower CD14 error on familiar exposures only in matrix sensitivity,evidence.json,sensitivity,zero,lower,"2000 crossed draws [-0.01130,-0.00166]",reported totals disagree,supported

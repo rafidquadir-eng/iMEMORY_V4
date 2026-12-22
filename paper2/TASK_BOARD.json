@@ -1,5 +1,5 @@
 {
-  "phases_1_4": {"plan":"PHASES_1_4_EXECUTION_PLAN.md","registration":"reviews/20261222T230004Z/CHECKPOINT.md","benchmarks":"reviews/20261222T230648Z/CHECKPOINT.md","controls":"reviews/20261222T231138Z/CHECKPOINT.md","final":"reviews/20261222T231642Z/CHECKPOINT.md","extension":"reviews/20261222T232121Z/CHECKPOINT.md"},
+  "phases_1_4": {"plan":"PHASES_1_4_EXECUTION_PLAN.md","registration":"reviews/20261222T230004Z/CHECKPOINT.md","benchmarks":"reviews/20261222T230648Z/CHECKPOINT.md","controls":"reviews/20261222T231138Z/CHECKPOINT.md","final":"reviews/20261222T231642Z/CHECKPOINT.md","extension":"reviews/20261222T232121Z/CHECKPOINT.md","amended_final":"reviews/20261222T232619Z/CHECKPOINT.md"},
   "project": "iMEMORY Paper 2",
   "branch": "paper2/benchmark-audit",
   "source_commit": "1e4771327e8526b083d658845e700addc8a2c82e",
@@ -17,18 +17,18 @@
     {"id":"01","work":"Read-only provenance checks","status":"partial","review":"reviews/20261222T231138Z/CHECKPOINT.md"},
     {"id":"02","work":"Independent replay on second host","status":"reproduced","review":"reviews/20261222T202835Z/CHECKPOINT.md"},
     {"id":"03","work":"Independent causal and comparator audit","status":"reproduced","review":"reviews/20261222T202306Z/CHECKPOINT.md"},
-    {"id":"04","work":"Lock extension protocol and resources","status":"complete","review":"reviews/20261222T230004Z/CHECKPOINT.md"},
+    {"id":"04","work":"Lock extension protocol and resources","status":"complete","review":"reviews/20261222T232121Z/CHECKPOINT.md"},
     {"id":"05","work":"Group-aware sensitivity and conditional inductive benchmark","status":"partial","review":"reviews/20261222T230648Z/CHECKPOINT.md","track_A":"complete","track_B":"blocked"},
     {"id":"06","work":"Graph stress tests and held-out setting evaluation","status":"partial","review":"reviews/20261222T231138Z/CHECKPOINT.md"},
-    {"id":"07","work":"Data terms, feasibility and split inventory","status":"partial","review":"reviews/20261222T230648Z/CHECKPOINT.md"},
-    {"id":"08","work":"Intervention shift prediction and identifiability","status":"partial","review":"reviews/20261222T230648Z/CHECKPOINT.md"},
+    {"id":"07","work":"Data terms, feasibility and split inventory","status":"partial","review":"reviews/20261222T232619Z/CHECKPOINT.md"},
+    {"id":"08","work":"Intervention shift prediction and identifiability","status":"partial","review":"reviews/20261222T232619Z/CHECKPOINT.md"},
     {"id":"09","work":"Paired public modalities and simulation controls","status":"partial","review":"reviews/20261222T231138Z/CHECKPOINT.md"},
     {"id":"10","work":"Retrospective design policy evaluation","status":"complete","review":"reviews/20261222T231138Z/CHECKPOINT.md"},
-    {"id":"11","work":"Private build and public checkpoint review","status":"partial","review":"reviews/20261222T231642Z/CHECKPOINT.md"}
+    {"id":"11","work":"Private build and public checkpoint review","status":"partial","review":"reviews/20261222T232619Z/CHECKPOINT.md"}
   ],
   "clinical_work": "deferred",
   "release_approved": false,
-  "final_review": "reviews/20261222T231642Z/INDEX.csv",
+  "final_review": "reviews/20261222T232619Z/INDEX.csv",
   "translational_plan": {"runbook":"TRANSLATIONAL_PLAN.md","review":"reviews/20261222T193814Z/CHECKPOINT.md","status":"partial","protocol":"reviews/20261222T201621Z/protocol.json","base":"b88ee34294978974c185fa74d356cc43618120e3","calibration":"reviews/20261222T202306Z/CHECKPOINT.md","empirical":"reviews/20261222T202544Z/CHECKPOINT.md","development":"reviews/20261222T202835Z/CHECKPOINT.md","secondary_lock":"reviews/20261222T203319Z/CHECKPOINT.md","support":"reviews/20261222T203502Z/CHECKPOINT.md","intensity":"reviews/20261222T203615Z/CHECKPOINT.md"},
   "post_hoc_review": "reviews/20261222T151502Z/CHECKPOINT.md"
 }
