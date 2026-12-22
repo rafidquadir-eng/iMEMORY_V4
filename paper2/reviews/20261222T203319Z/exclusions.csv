@@ -1,0 +1,3 @@
+design,excluded,reason
+strong,6 auxiliary lights,no strong distribution in release
+strong,all other settings,incompatible sensor assignment

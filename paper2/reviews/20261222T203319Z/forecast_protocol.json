@@ -1,0 +1,11 @@
+{
+  "source": "lt_interventions_standard_v1, same ZIP, digest and design as 1231cec, five previously unscored strong runs",
+  "prior": "All mid runs now inspected. The five strong outcomes have not been read by this team. Same device, reference blocks and identities as mid. This secondary test has no independent replicate claim.",
+  "unit": "One strong run for each RGB and polarizer actuator, 1000 readings each. No strong auxiliary lights. For each target leave its entire identity out of mid training and exclude all other strong runs. Reuse the assigned 500-row evaluation control and 4500-row reference fit block. Test target overlap and check timestamps. No rows as replicates.",
+  "feature": "Use the same reference features with scheduled mean shift 171 for colors or 80.5 for angles. Confirm observed command support before scoring with the same whole-degree decoding. No treated features.",
+  "primary": "Mean intersection .05 minus common ridge MSE over four readouts then five identities, useful <=-.01. Report descriptive range and wins. Frozen masks and predictor from prior light.py. Projected GSP exact masks as exploratory sensitivity. No new selection, no p values.",
+  "controls": "Same fold train-only scaling, no-change, training mean, PCR3, ridge 1, MLP as before. Latent Gaussian linear mean-response regression, latent width 3, diagonal learned noise, KL .001, Adam .02 200 steps, exact expected MSE, seeds 230-232, average errors across seeds. Matched linear decoder unrestricted or with fixed latent chain (.7,-.5), open and intersection predictions. No distributions or inferred latent graph. A linear transformation can be absorbed.",
+  "nuisance": "As algorithmic drift sensitivity use the first or last 2250 of the reference block for descriptors and masks only. Hold outcome scale fixed. Changes may reflect sample size. No assigned batch variable. No cross-device inference.",
+  "stop": "Abort on invalid support, nonfinite outcomes, digest or overlap failure. No tuning. Order RGB then angles. Descriptive only due to five groups. Keep prior primary results.",
+  "date": "2026-12-22"
+}

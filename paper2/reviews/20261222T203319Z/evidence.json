@@ -1,0 +1,35 @@
+{
+  "source_revision": "cbe4f52db93118e2114e11bae0da05b3fd492d8b",
+  "protocol_revision": "1231cec912f2967eb70cbaf35b08f079c10102b6",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "WP04 · Secondary intensity stress test",
+  "rerun": "python -m json.tool reviews/20261222T203319Z/forecast_protocol.json\npython reviews/20261222T201621Z/gate.py",
+  "missing": {
+    "external": {
+      "estimate": null,
+      "reason": "same device only"
+    }
+  },
+  "evidence": {
+    "secondary": {
+      "status": "deferred",
+      "analysis": "protocol",
+      "unit": "actuator",
+      "seed": "230-232",
+      "split": "identity and intensity",
+      "comparator": "ridge",
+      "effect": null,
+      "direction": "lower planned",
+      "uncertainty": "descriptive",
+      "limitation": "same device and prior mid outcomes",
+      "output": "forecast_protocol.json",
+      "reviewer_verdict": "unsupported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T201621Z/CHECKPOINT.md",
+    "reviews/20261222T202544Z/CHECKPOINT.md",
+    "reviews/20261222T202835Z/CHECKPOINT.md"
+  ]
+}
