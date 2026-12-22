@@ -1,0 +1,48 @@
+{
+  "source_revision": "e59d056eb2e14eb71756ecae639ba28bb26b97c1",
+  "protocol_revision": "1231cec912f2967eb70cbaf35b08f079c10102b6",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "WP04 and WP08 · Failed intensity support check",
+  "rerun": "PYTHONPATH=reviews/20261222T202544Z PYTHONHASHSEED=42 OPENBLAS_NUM_THREADS=1 python reviews/20261222T203502Z/stress.py \"$LIGHT_ZIP\"\npython -m json.tool reviews/20261222T203502Z/forecast_protocol.json",
+  "missing": {
+    "five_run": {
+      "estimate": null,
+      "reason": "command support gate failed before scoring"
+    }
+  },
+  "evidence": {
+    "failed": {
+      "status": "failed",
+      "analysis": "secondary forecast",
+      "unit": "actuator",
+      "seed": "230-232",
+      "split": "five stronger settings",
+      "comparator": "ridge",
+      "effect": null,
+      "direction": "unavailable",
+      "uncertainty": "none",
+      "limitation": "polarizer command coverage",
+      "output": "stress.py",
+      "reviewer_verdict": "unsupported"
+    },
+    "levels": {
+      "status": "complete",
+      "analysis": "input audit",
+      "unit": "run",
+      "seed": null,
+      "split": "both angle runs",
+      "comparator": "40 nominal levels",
+      "effect": 39,
+      "direction": "one absent",
+      "uncertainty": "exact count",
+      "limitation": "recorded settings",
+      "output": "exclusions.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T202544Z/CHECKPOINT.md",
+    "reviews/20261222T203319Z/CHECKPOINT.md"
+  ]
+}

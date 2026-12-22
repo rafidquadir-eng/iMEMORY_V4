@@ -1,0 +1,2 @@
+stage,limit,stop
+secondary,existing CPU and existing source only,900 MiB total scratch

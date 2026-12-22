@@ -1,0 +1,8 @@
+{
+  "base": "e59d056eb2e14eb71756ecae639ba28bb26b97c1",
+  "date": "2026-12-22",
+  "original": "Stopped before scoring. Input commands inspected. Code read outcome arrays but no summary scores were produced. The analyst saw command supports only.",
+  "amendment": "Post hoc scope change prompted by failed support checks. Preserve five-run failure. Three RGB runs satisfy the original support criterion. Retain all settings, thresholds, models and control blocks. Exclude both polarizers from the secondary stress task only. No additional settings or inferential tests.",
+  "rounding": "Retain locked RGB shift descriptors 86 and 171. Exact endpoint midpoint changes are 85.5 and 170.5. The predictors use a half-unit upward approximation.",
+  "unit": "Three actuators on one device. Mean gated minus ridge MSE with descriptive range. No independent validation."
+}

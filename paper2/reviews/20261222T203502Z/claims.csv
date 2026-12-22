@@ -1,0 +1,3 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Five-run contrast,evidence.json,failed,ridge,unavailable,none,polarizer command coverage,unsupported
+Angle command coverage,evidence.json,levels,40 nominal levels,one absent,exact count,recorded settings,supported

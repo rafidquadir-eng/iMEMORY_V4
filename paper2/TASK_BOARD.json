@@ -28,6 +28,6 @@
   "clinical_work": "deferred",
   "release_approved": false,
   "final_review": "reviews/20261222T144608Z/INDEX.csv",
-  "translational_plan": {"runbook":"TRANSLATIONAL_PLAN.md","review":"reviews/20261222T193814Z/CHECKPOINT.md","status":"running","protocol":"reviews/20261222T201621Z/protocol.json","base":"b88ee34294978974c185fa74d356cc43618120e3","calibration":"reviews/20261222T202306Z/CHECKPOINT.md","empirical":"reviews/20261222T202544Z/CHECKPOINT.md","development":"reviews/20261222T202835Z/CHECKPOINT.md","secondary_lock":"reviews/20261222T203319Z/CHECKPOINT.md"},
+  "translational_plan": {"runbook":"TRANSLATIONAL_PLAN.md","review":"reviews/20261222T193814Z/CHECKPOINT.md","status":"running","protocol":"reviews/20261222T201621Z/protocol.json","base":"b88ee34294978974c185fa74d356cc43618120e3","calibration":"reviews/20261222T202306Z/CHECKPOINT.md","empirical":"reviews/20261222T202544Z/CHECKPOINT.md","development":"reviews/20261222T202835Z/CHECKPOINT.md","secondary_lock":"reviews/20261222T203319Z/CHECKPOINT.md","support":"reviews/20261222T203502Z/CHECKPOINT.md"},
   "post_hoc_review": "reviews/20261222T151502Z/CHECKPOINT.md"
 }
