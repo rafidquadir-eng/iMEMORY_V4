@@ -11,7 +11,7 @@
     "independent_validation": false
   },
   "next_session": [
-    {"id":"00","work":"Review prior local work and checkpoint eligible new findings","status":"complete","review":"reviews/20261222T102807Z/CHECKPOINT.md"},
+    {"id":"00","work":"Review prior local work and checkpoint eligible new findings","status":"complete","review":"reviews/20261222T102807Z/CHECKPOINT.md","independent_review":"reviews/20261222T103808Z/CHECKPOINT.md"},
     {"id":"01","work":"Read-only provenance checks","status":"pending"},
     {"id":"02","work":"Independent replay on second host","status":"pending"},
     {"id":"03","work":"Independent causal and comparator audit","status":"pending"},

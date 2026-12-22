@@ -1,0 +1,4 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Learned classifier decline exceeds majority decline,evidence.json,additional_drop,training majority,positive for each seed,seed range only,prior exposure and fold composition,supported
+Family grouping leaves exact matches,evidence.json,overlap,linked families,more test rows with training matches,seed range only,vector identity does not prove donor identity,supported
+Truncation beats both comparators for the same target,evidence.json,comparators,conditional and marginal,zero qualifying codes,descriptive,coarse settings and potential data overlap,unsupported

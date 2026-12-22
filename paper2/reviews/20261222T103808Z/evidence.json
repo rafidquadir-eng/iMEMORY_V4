@@ -1,0 +1,91 @@
+{
+  "source_revision": "f9a5de53a0c5f2f373188787178b1938d6a68fc9",
+  "status": "reproduced",
+  "scope": "Independent aggregate checks and selected source replay",
+  "python": "3.12.14",
+  "environment": "CPU, direct packages in results/paper2/versions.txt",
+  "digests": {
+    "BASELINE.sha256": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+    "reviews/20261222T102807Z/evidence.json": "802345723a6812678dedee0a2ffe10c01bc4b43a5573391933d39f4fdcab41db",
+    "results/paper2/probe/scores.csv": "0c2e5940da6cf53683ec0986b5451f915c3eb9d1f97ab96378eb84700da92b3b",
+    "results/paper2/probe/overlap.csv": "80ed9d2902dbb63c1228d48af7e5ae5124c14ce5cd5e6dd61d2e4a5ae04cfd7f",
+    "results/paper2/conditional_check.csv": "1deeb8574886580699c1105d1ba3752e3a2249800b92796419686007afaaa897",
+    "tests/test_wp00_review.py": "6caa0170334a699ef1f591dea209c50391c76fbd7ac60feaf24ce6b214eae704"
+  },
+  "additional_drop": {
+    "status": "reproduced",
+    "analysis": "post hoc",
+    "seed": [
+      42,
+      43,
+      44
+    ],
+    "unit": "one frozen export",
+    "split": "row minus grouped within seed",
+    "effect": {
+      "family": {
+        "ridge": [
+          0.417334,
+          0.414718,
+          0.419692
+        ],
+        "nearest": [
+          0.494663,
+          0.490563,
+          0.497495
+        ]
+      },
+      "connected": {
+        "ridge": [
+          0.331282,
+          0.321071,
+          0.344882
+        ],
+        "nearest": [
+          0.50343,
+          0.485252,
+          0.514366
+        ]
+      }
+    },
+    "order": [
+      "mean",
+      "minimum",
+      "maximum"
+    ],
+    "uncertainty": "seed range only",
+    "verdict": "supported",
+    "source": "results/paper2/probe/scores.csv",
+    "sha256": "0c2e5940da6cf53683ec0986b5451f915c3eb9d1f97ab96378eb84700da92b3b"
+  },
+  "overlap": {
+    "unit": "test rows with exact vector in training",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "family": [
+      203,
+      207,
+      199
+    ],
+    "connected": [
+      0,
+      0,
+      0
+    ],
+    "verdict": "supported"
+  },
+  "comparators": {
+    "unit": "coded target",
+    "codes": 5,
+    "better_than_marginal": 1,
+    "better_than_conditional": 4,
+    "better_than_both": 0,
+    "uncertainty": "descriptive only",
+    "verdict": "no consistent advantage"
+  },
+  "independent_clinical_validation": false,
+  "report": "CHECKPOINT.md"
+}

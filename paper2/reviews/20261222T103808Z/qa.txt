@@ -1,0 +1,8 @@
+Baseline manifest passed 38/38. WP00 manifest passed 5/5.
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -p no:cacheprovider tests
+14 passed, including 11 original public checks and 3 new checks.
+New checks independently reconstruct excess drops from decimal scores, verify input hashes and test exact overlap and comparator identities.
+Source check in disposable copy with OPENBLAS_NUM_THREADS=1 and PYTHONHASHSEED=42
+python src/v4_probe_qc.py "$V4_GIT" matched 9 ridge summaries and 441 sampled nearest-neighbor predictions.
+python src/sachs_source.py on pinned cached public files, then python src/p2_graph.py, python src/p2_intervention.py, python src/conditional_check.py, python src/pairedbench.py and python src/paired_deltas.py reproduced stored tables byte for byte. The causal package emitted a dependency deprecation warning.
+No clinical evaluation, new second-host certification, private test claims or release clearance from this public suite. No PDF in this checkpoint.
