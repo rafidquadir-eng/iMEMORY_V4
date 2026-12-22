@@ -1,0 +1,5 @@
+stage,limit,stop
+CPU,one BLAS thread per task,stop affected task at 90 percent
+scratch,1 GiB additional,900 MiB
+source,25 MB per processed example,metadata first
+GPU,none,no device
