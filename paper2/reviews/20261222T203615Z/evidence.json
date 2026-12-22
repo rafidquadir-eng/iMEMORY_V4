@@ -1,0 +1,49 @@
+{
+  "source_revision": "7e28f6087eadb44ff9de2b5dbb16bf2d8d3ade4a",
+  "protocol_revision": "1231cec912f2967eb70cbaf35b08f079c10102b6",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "WP08 · Secondary color extrapolation",
+  "rerun": "export PYTHONHASHSEED=42 OPENBLAS_NUM_THREADS=1\nexport PYTHONPATH=reviews/20261222T202544Z:reviews/20261222T203502Z\npython reviews/20261222T203615Z/support_audit.py \"$LIGHT_ZIP\" | cmp - reviews/20261222T203615Z/angle_support.csv\npython reviews/20261222T203615Z/colors.py \"$LIGHT_ZIP\" | cmp - reviews/20261222T203615Z/colors.csv",
+  "missing": {
+    "five_run": {
+      "estimate": null,
+      "reason": "angle support failure remains"
+    }
+  },
+  "evidence": {
+    "gate": {
+      "status": "partial",
+      "analysis": "post hoc descriptive",
+      "unit": "color actuator",
+      "seed": 81,
+      "split": "stronger setting and identity withheld",
+      "comparator": "ridge",
+      "effect": 0.0,
+      "direction": "identical",
+      "uncertainty": "range 0 to 0",
+      "limitation": "same mask",
+      "output": "colors.csv",
+      "reviewer_verdict": "supported"
+    },
+    "latent": {
+      "status": "partial",
+      "analysis": "post hoc descriptive",
+      "unit": "color actuator",
+      "seed": "230-232",
+      "split": "stronger setting and identity withheld",
+      "comparator": "ridge",
+      "effect": 1.672166227,
+      "direction": "higher",
+      "uncertainty": "range .744 to 2.638",
+      "limitation": "three groups",
+      "output": "colors.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T202544Z/CHECKPOINT.md",
+    "reviews/20261222T203319Z/CHECKPOINT.md",
+    "reviews/20261222T203502Z/CHECKPOINT.md"
+  ]
+}
