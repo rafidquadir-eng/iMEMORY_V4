@@ -1,0 +1,6 @@
+feature,availability,use
+synthetic channel and intensity,pre-exposure,input
+context and product with descriptor,pre-exposure,input
+synthetic paired difference,post-exposure,training response or evaluation only
+latent truth,simulation,calibration alignment and evaluation only
+empirical descriptors,unverified,excluded

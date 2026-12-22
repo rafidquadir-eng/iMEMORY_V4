@@ -1,0 +1,3 @@
+scope,control,decision
+paired simulation,full training derangement,applied to cross-view prediction
+empirical retrieval,batch-only and shuffled within strata,no eligible identity gallery

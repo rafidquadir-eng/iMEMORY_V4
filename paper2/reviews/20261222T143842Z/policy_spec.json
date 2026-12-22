@@ -1,0 +1,27 @@
+{
+  "roots": 4,
+  "prior": "uniform",
+  "candidate_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "initial": 8,
+  "sealed": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "budget": 4,
+  "observation": "Independent Bernoulli. Correct probability .2+.6*(1-.1*(id mod 3))*I(root=id mod 4). Alternative assumed .1+.8*I.",
+  "information": "Joint orientation entropy reduction in bits",
+  "weighted": "Epistemic variance times expected 1+Y. Binary range 1 to 2. No clipping.",
+  "ties": "Smallest ID after rounding priority to 14 decimals",
+  "oracle": "Minimum achievable same-updater sealed area among all 1680 ordered sequences in hindsight"
+}

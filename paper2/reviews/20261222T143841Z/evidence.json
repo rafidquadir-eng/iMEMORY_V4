@@ -1,0 +1,60 @@
+{
+  "wp": "WP09",
+  "status": "partial",
+  "source_revision": "92ddc1a4ac85c66e6dce1f686127a71ecbc973ff",
+  "protocol_revision": "f072f2843f8a15467197ddcebe144b88778b18a3",
+  "source_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "environment": "Python 3.12.3 CPU, direct pins results/paper2/versions.txt",
+  "scope": "Simulated paired views",
+  "remaining": "Verify APOLLO code use and runtime plus genuinely paired observations before empirical comparison.",
+  "rerun": "SCRIPT=\"$PWD/reviews/20261222T143841Z/views.py\"\n(cd \"$EMPTY_DEV\" && OPENBLAS_NUM_THREADS=1 python \"$SCRIPT\" dev)\n(cd \"$EMPTY_EVAL\" && OPENBLAS_NUM_THREADS=1 python \"$SCRIPT\" eval)",
+  "missing": {
+    "coarsening.csv": "No qualified lineage-resolved measurements.",
+    "retrieval": "No matched gallery.",
+    "APOLLO": "Rights and environment unresolved."
+  },
+  "evidence": {
+    "primary": {
+      "status": "partial",
+      "analysis": "simulation",
+      "unit": "seed",
+      "seed": "920–929",
+      "split": "200/100/200",
+      "model": "regularized CCA",
+      "comparator": "PCA",
+      "effect": [
+        [
+          0.114253,
+          0.016526
+        ],
+        [
+          -0.009329,
+          0.003403
+        ]
+      ],
+      "direction": "sign varies",
+      "uncertainty": "paired means and MCSE",
+      "limitation": "Synthetic views",
+      "output": "view_metrics.csv",
+      "verdict": "supported"
+    },
+    "control": {
+      "status": "partial",
+      "analysis": "simulation",
+      "unit": "seed",
+      "seed": "920–929",
+      "split": "disjoint calibration",
+      "model": "CCA",
+      "comparator": "shuffled",
+      "effect": [
+        0.229779,
+        0.018391
+      ],
+      "direction": "positive",
+      "uncertainty": "mean and MCSE",
+      "limitation": "Shared nuisance can dominate",
+      "output": "view_metrics.csv",
+      "verdict": "supported"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+model,completed,failed
+ridge,10,0
+zero,10,0
+mean,10,0
+mlp,10,0
+free,10,0
+chain,10,0
+mmd,10,0

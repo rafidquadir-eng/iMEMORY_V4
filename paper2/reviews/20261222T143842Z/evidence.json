@@ -1,0 +1,40 @@
+{
+  "wp": "WP10",
+  "status": "complete",
+  "source_revision": "92ddc1a4ac85c66e6dce1f686127a71ecbc973ff",
+  "protocol_revision": "f072f2843f8a15467197ddcebe144b88778b18a3",
+  "source_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "environment": "Python 3.12.3 CPU, direct pins results/paper2/versions.txt",
+  "scope": "Retrospective policy simulation",
+  "remaining": "none",
+  "rerun": "SCRIPT=\"$PWD/reviews/20261222T143842Z/policy.py\"\n(cd \"$EMPTY_DEV\" && OPENBLAS_NUM_THREADS=1 python \"$SCRIPT\" dev)\n(cd \"$EMPTY_EVAL\" && OPENBLAS_NUM_THREADS=1 python \"$SCRIPT\" eval)",
+  "missing": {
+    "real_transfer": "No qualified retrospective observation panel."
+  },
+  "evidence": {
+    "area": {
+      "status": "complete",
+      "analysis": "simulation",
+      "unit": "seed",
+      "seed": "10200–10299",
+      "split": "permanent test panel",
+      "model": "joint entropy",
+      "comparator": "random",
+      "effect": [
+        [
+          -0.0063328858,
+          0.0034215673
+        ],
+        [
+          0.0033770534,
+          0.0084754412
+        ]
+      ],
+      "direction": "sign varies",
+      "uncertainty": "mean and paired MCSE",
+      "limitation": "No real-world transfer tested",
+      "output": "policy_comparison.csv",
+      "verdict": "supported"
+    }
+  }
+}

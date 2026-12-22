@@ -1,0 +1,3 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+CCA minus PCA cross-view R² for base and weak signal,evidence.json,primary,PCA,sign varies,paired means and MCSE,Synthetic views,supported
+Base CCA gain over disrupted pairs,evidence.json,control,shuffled,positive,mean and MCSE,Shared nuisance can dominate,supported

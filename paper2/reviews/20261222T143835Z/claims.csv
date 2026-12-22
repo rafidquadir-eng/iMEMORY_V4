@@ -1,0 +1,3 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Chain minus ridge shift MSE,evidence.json,loss,ridge,higher error,mean and paired MCSE,Recurring mechanisms,supported
+Aligned target accuracy and closure errors,evidence.json,latent,known truth,imperfect,10 seed means,Structure mask supplied,supported

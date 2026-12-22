@@ -1,0 +1,4 @@
+scope,decision,reason
+synthetic,run,Known one-to-one pair index with train-only corruption
+empirical,excluded,No qualified observation pairs or matched identity groups
+APOLLO,blocked,Software reuse terms unresolved and reference runtime unavailable

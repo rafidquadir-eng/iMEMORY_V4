@@ -1,0 +1,53 @@
+{
+  "wp": "WP08",
+  "status": "partial",
+  "source_revision": "92ddc1a4ac85c66e6dce1f686127a71ecbc973ff",
+  "protocol_revision": "f072f2843f8a15467197ddcebe144b88778b18a3",
+  "source_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "environment": "Python 3.12.3 CPU, direct pins results/paper2/versions.txt",
+  "scope": "Simulated shift prediction",
+  "remaining": "Qualify measured features, matched controls and pre-exposure descriptors before any empirical study.",
+  "rerun": "# Also install autograd 1.8.0 in the isolated environment.\nSCRIPT=\"$PWD/reviews/20261222T143835Z/shift.py\"\n(cd \"$EMPTY_DEV\" && OPENBLAS_NUM_THREADS=1 python \"$SCRIPT\" dev)\n(cd \"$EMPTY_EVAL\" && OPENBLAS_NUM_THREADS=1 python \"$SCRIPT\" eval)",
+  "missing": {
+    "empirical_shift": "No qualified atlas."
+  },
+  "evidence": {
+    "loss": {
+      "status": "partial",
+      "analysis": "simulation",
+      "unit": "identity within seed",
+      "seed": "810–819",
+      "split": "72/24/24",
+      "model": "chain",
+      "comparator": "ridge",
+      "effect": [
+        0.00014765303,
+        0.00020334175
+      ],
+      "direction": "higher error",
+      "uncertainty": "mean and paired MCSE",
+      "limitation": "Recurring mechanisms",
+      "output": "ood_metrics.csv",
+      "verdict": "supported"
+    },
+    "latent": {
+      "status": "partial",
+      "analysis": "simulation",
+      "unit": "seed",
+      "seed": "810–819",
+      "split": "calibration only alignment",
+      "model": "chain",
+      "comparator": "known truth",
+      "effect": [
+        0.58958333,
+        2.8
+      ],
+      "direction": "imperfect",
+      "uncertainty": "10 seed means",
+      "limitation": "Structure mask supplied",
+      "output": "ablations.csv",
+      "verdict": "supported"
+    }
+  },
+  "additional_dependency": "autograd==1.8.0"
+}

@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed 38 entries
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -p no:cacheprovider tests passed 24 upstream checks
+One pilot seed, ten evaluation seeds and nine cases. All 270 evaluation combinations finite. Derangement counts and paired deltas checked. No visual outputs.
