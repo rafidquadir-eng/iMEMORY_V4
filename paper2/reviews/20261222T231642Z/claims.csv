@@ -1,0 +1,3 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+No observed row-level advantage on the concealed checklist,evidence.json,review,scripted,same,16 cases,one checklist only,supported
+Clinical benefit supported,evidence.json,clinical,none,unknown,no estimate,endpoint and permissions unresolved,unsupported

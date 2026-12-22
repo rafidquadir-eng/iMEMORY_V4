@@ -1,0 +1,12 @@
+scope,question,unit,release,lock,table,row,contrast,uncertainty,multiplicity,replication,verdict
+development,pilot count,profile,Zenodo 20142386,plan 284113a,230004Z/pilot_controls.csv,chemical key agreement,pinned expectation,census,none,profile count only,supported
+development,historical named comparator,profile,Broad,plan 284113a,230004Z/pilot_controls.csv,Broad annotation,unrun,terms,none,no,unsupported
+retrieval,rank fusion adds value,target,ChEMBL33 JUMP,1fdba65,230648Z/matched_nulls.csv,test,fusion minus structure,conditional percentile,descriptive,no,unsupported
+retrieval,matched source sensitivity,target,ChEMBL33 JUMP,1fdba65,230648Z/matched_nulls.csv,same,fusion minus structure,conditional percentile,descriptive,no,supported as sensitivity only
+forecast,graph reduces error,target,CZI pooled summary,1fdba65,230648Z/paired_effects.csv,identity message,graph minus ridge,conditional percentile,descriptive,no,unsupported
+forecast,mean lowest error,target,CZI pooled summary,1fdba65,230648Z/paired_effects.csv,identity mean,all models,point estimates,descriptive,no,supported on this sample
+attribution,graph union distinct,actuator,light v1,1fdba65,231138Z/orientation_disagreement.csv,class_only,union,exact,none,development,unsupported
+policy,lower mean replay area,order,light v1,1fdba65,231138Z/policy_risk.csv,unit variance,random,overlapping orders,descriptive,no,supported in replay only
+pairing,within-block gain,diet,Martin INRA,1fdba65,231138Z/pairing_nulls.csv,both directions,permuted pairing,conditional tails,nominal,no,unsupported
+simulation,fork recovery,draw,Gaussian,post hoc,231138Z/graph_calibration.csv,fork,30 vs 500,100 draws,descriptive,no,simulation only
+clinical,week 24 validation,study,GEO,plan 284113a,231138Z/translation.csv,GSE200306,none,unavailable,none,no,unsupported

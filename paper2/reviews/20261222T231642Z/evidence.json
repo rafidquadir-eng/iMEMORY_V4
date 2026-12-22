@@ -1,0 +1,66 @@
+{
+  "source_revision": "2692207b08e7605ffb797bebe76e019fa5df6daa",
+  "protocol_revision": "1fdba653a7bb87185ce388222acded0f0f7e4114",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "C5 · Four-phase evidence decision",
+  "rerun": "set -eu\numask 077\nexport OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=42 PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1\nsha256sum --strict --quiet -c BASELINE.sha256\nfor d in reviews/*; do (cd \"$d\" && sha256sum --strict --quiet -c SHA256SUMS); done\npython -B src/check_review_index.py reviews/20261222T231642Z/INDEX.csv\nlog=$(mktemp)\npython -B src/run_cycle_checks.py > \"$log\"\npython -B src/verify_cycle.py \"$log\"\n# Replays with authorized inputs follow the C1, C2 and C3b checkpoint recipes.",
+  "missing": {
+    "publication": {
+      "estimate": null,
+      "reason": "no independent verification of a useful benefit or failure boundary"
+    },
+    "clinical": {
+      "estimate": null,
+      "reason": "no approval"
+    },
+    "pilot_labels": {
+      "estimate": null,
+      "reason": "terms unresolved"
+    }
+  },
+  "evidence": {
+    "review": {
+      "status": "complete",
+      "analysis": "synthetic",
+      "unit": "case",
+      "seed": null,
+      "split": "same randomized cases",
+      "comparator": "scripted",
+      "effect": [
+        8,
+        0,
+        0,
+        8
+      ],
+      "direction": "same",
+      "uncertainty": "16 cases",
+      "limitation": "one checklist only",
+      "output": "review_control.csv",
+      "reviewer_verdict": "supported"
+    },
+    "clinical": {
+      "status": "blocked",
+      "analysis": "eligibility",
+      "unit": "study",
+      "seed": null,
+      "split": "no participant data",
+      "comparator": "none",
+      "effect": null,
+      "direction": "unknown",
+      "uncertainty": "no estimate",
+      "limitation": "endpoint and permissions unresolved",
+      "output": "coverage.csv",
+      "reviewer_verdict": "unsupported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T230004Z/CHECKPOINT.md",
+    "reviews/20261222T230648Z/CHECKPOINT.md",
+    "reviews/20261222T231138Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/verify_cycle.py": "ebb47f358e9e52bfe6b290709677021e3e945e4b5b7a11ba2db69b5f2f797cd0",
+    "tests/test_inventory.py": "eb159988785020431330ab260ec8bbd4a876b45e272e73fb7c0278f941f545c7"
+  }
+}

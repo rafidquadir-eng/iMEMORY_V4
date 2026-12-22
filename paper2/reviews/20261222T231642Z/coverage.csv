@@ -1,0 +1,15 @@
+source,unit,available,evaluation,scope,exclusions
+JUMP compound,profile,6149,505,alternate filtered development,5644 without unique recorded active
+JUMP CRISPR,profile,2318,NA,coverage only,no aligned reference
+JUMP ORF,profile,1711,NA,coverage only,no aligned reference
+JUMP Gallery,well,3840,NA,ten plates and 320 contemporaneous vehicle wells,assay_flow in C1
+JUMP gallery,identity,308,51,200 gallery and 57 validation,2 test queries without gallery positives retained in all-query metrics
+LINCS I delta,instance,49216,NA,QC only,zero locked overlaps
+LINCS II,signature,118050,NA,metadata only,no expression transfer
+CZI pooled,contrast,33983,96,384 summaries acquired including 288 training,subset across settings
+CZI pooled,target,11526,32,11086 shared then 9322 with descriptors then 128 sampled,96 train
+Parse,donor,NA,NA,screen only,rights and units unresolved
+SHARE-seq,animal,NA,NA,screen only,rights and pairing unresolved
+Nutrimouse,animal,40,40,post hoc,ordering only
+Light,actuator,11,11,post hoc,one apparatus
+LN,study,4,NA,metadata only,no clinical evaluation

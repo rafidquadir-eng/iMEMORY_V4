@@ -1,0 +1,3 @@
+review,fixtures,defective,clean,true_alerts,false_alerts,missed,correct_clean,retries,timing,cost,scope
+assisted,16,8,8,8,0,0,8,0,not recorded,not available,one concealed synthetic checklist
+scripted,16,8,8,8,0,0,8,0,approximately 0.000108 s,not available,same fields once

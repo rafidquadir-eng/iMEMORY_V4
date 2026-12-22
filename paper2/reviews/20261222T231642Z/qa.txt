@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -B src/run_cycle_checks.py with matched historical board. Raw discovery retains six board mismatch failures.
+54 current and 7 historical passed. Ordinary 54 passed, six failures against the wrong board. No skips. Original 42 current cases retained. Programmatic checks matched paired intervals and policy areas, primary CD4 and AP estimates. C2 and C3 replays used previously verified private source caches. Source checks included primary article and accession records. Automated PDF checks passed on seven pages plus three supplementary pages. No human signoff.
