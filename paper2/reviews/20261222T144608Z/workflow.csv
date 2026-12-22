@@ -1,0 +1,6 @@
+stage,exposure,decision,evidence
+baseline,all published scores known,replay pinned inputs,WP02 and WP03
+design,prior signs and exploratory findings known,worker review and branch lock,WP04
+analysis,simulation truth used only for generation calibration and scoring,run deterministic entry points without model calls,WP05 to WP10
+review,workers saw staged results and protocol,independent arithmetic and privacy checks,WP11
+publication,no human approval inferred,stop at scientific review,INDEX.csv

@@ -1,0 +1,4 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Ridge gap depends on scoring weights,evidence.json,weights,row then family weights,smaller with family weights,seed means,Exposed encoder,supported
+Injected fixture violations detected,evidence.json,faults,clean fixtures,all detected,fixed cases,No productivity comparison,supported
+Disease-specific causal validation established,evidence.json,external,none,unresolved,none,No eligible design,unsupported

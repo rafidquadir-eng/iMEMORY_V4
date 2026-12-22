@@ -1,0 +1,90 @@
+{
+  "wp": "WP11",
+  "status": "partial",
+  "source_revision": "fa1bab6e7bf31cfe650d403dcf6d762b8d8e4ddf",
+  "protocol_revision": "f072f2843f8a15467197ddcebe144b88778b18a3",
+  "source_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "environment": "Python 3.12.3 CPU, direct pins results/paper2/versions.txt",
+  "scope": "Consolidated methods audit and private draft QA",
+  "remaining": "Human page inspection, authorship, affiliations, funding, conflicts, source permissions and independent scientific review remain open.",
+  "rerun": "export PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=42\npython src/check_review_index.py reviews/20261222T144608Z/INDEX.csv\npython -m pytest -p no:cacheprovider -q tests reviews/20261222T144608Z/test_checkpoint.py\npython reviews/20261222T144608Z/audit.py\npython reviews/20261222T144608Z/paired_graph.py",
+  "missing": {
+    "manual_visual_signoff": "Human inspection required. Draft held privately.",
+    "empirical_transfer": "No qualifying independent data."
+  },
+  "evidence": {
+    "weights": {
+      "status": "partial",
+      "analysis": "post hoc",
+      "unit": "family",
+      "seed": "42–44",
+      "split": "row versus family",
+      "model": "ridge",
+      "comparator": "row then family weights",
+      "effect": [
+        0.433012,
+        0.042775
+      ],
+      "direction": "smaller with family weights",
+      "uncertainty": "seed means",
+      "limitation": "Exposed encoder",
+      "output": "reviews/20261222T143549Z/split_metrics.csv",
+      "verdict": "supported"
+    },
+    "faults": {
+      "status": "partial",
+      "analysis": "synthetic QA",
+      "unit": "injected defect",
+      "seed": null,
+      "split": "isolated checks",
+      "model": "deterministic rules",
+      "comparator": "clean fixtures",
+      "effect": {
+        "detected": 5,
+        "injected": 5,
+        "false_alerts": 0,
+        "clean_checks": 5
+      },
+      "direction": "all detected",
+      "uncertainty": "fixed cases",
+      "limitation": "No productivity comparison",
+      "output": "audit.py",
+      "verdict": "supported"
+    },
+    "external": {
+      "status": "partial",
+      "analysis": "eligibility",
+      "unit": "independent study",
+      "seed": null,
+      "split": "unavailable",
+      "model": "none",
+      "comparator": "none",
+      "effect": null,
+      "direction": "unresolved",
+      "uncertainty": "none",
+      "limitation": "No eligible design",
+      "output": "INDEX.csv",
+      "verdict": "unsupported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T102807Z/CHECKPOINT.md",
+    "reviews/20261222T103808Z/CHECKPOINT.md",
+    "reviews/20261222T142846Z/CHECKPOINT.md",
+    "reviews/20261222T142917Z/CHECKPOINT.md",
+    "reviews/20261222T142850Z/CHECKPOINT.md",
+    "reviews/20261222T143103Z/CHECKPOINT.md",
+    "reviews/20261222T143549Z/CHECKPOINT.md",
+    "reviews/20261222T143453Z/CHECKPOINT.md",
+    "reviews/20261222T143455Z/CHECKPOINT.md",
+    "reviews/20261222T143835Z/CHECKPOINT.md",
+    "reviews/20261222T143841Z/CHECKPOINT.md",
+    "reviews/20261222T143842Z/CHECKPOINT.md"
+  ],
+  "public_inputs": {
+    "revision": "1e4771327e8526b083d658845e700addc8a2c82e",
+    "metadata_sha256": "259569032a58aec4b82679dbf80845bb19fe99c703ab5ea44433fbbcacbfc3ab",
+    "vectors_sha256": "ea73e77c706524ee0b470ba5f3809d0559737e09ce6c034b42d894dc6e1fc35f",
+    "sachs_manifest_sha256": "23123a5fa905f8b0ea46eb6d9d655c5a3af549e47be812ea7d6e723e3923caba"
+  }
+}

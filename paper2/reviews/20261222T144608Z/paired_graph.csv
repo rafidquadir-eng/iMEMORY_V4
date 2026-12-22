@@ -1,0 +1,4 @@
+contrast,seeds,difference,mcse
+exact CPDAG chain minus cancellation,30,0.9333333333333333,0.046320555585310084
+deletion hits clean minus latent,30,0.7666666666666667,0.0785403232453173
+false alarm noise minus unchanged,30,0.16666666666666666,0.06920456654478331

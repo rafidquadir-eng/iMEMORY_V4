@@ -1,0 +1,8 @@
+source,record,check,limit
+V4,https://github.com/rafidquadir-eng/iMEMORY_V4/tree/1e4771327e8526b083d658845e700addc8a2c82e,public revision and input hashes checked,no raw rehosting or checkpoint lineage claim
+Sachs,https://pubmed.ncbi.nlm.nih.gov/15845847/,Science DOI 10.1126/science.1105809,distinct from derived tables
+bnlearn,https://www.bnlearn.com/research/sachs05/,pinned four source objects,reference conventions kept separate and no source data redistributed
+GSP,https://doi.org/10.1093/biomet/asaa104,Biometrika title and pages checked,finite-sample guarantees not inferred
+DCI,https://doi.org/10.1093/bioinformatics/btab167,Bioinformatics title and pages checked,simulations only
+Uhler and Zhang,https://arxiv.org/abs/2511.04790v1,section 3.2 assumptions and Theorem 21,not an identification claim
+APOLLO,https://doi.org/10.1038/s43588-025-00948-w,primary article and v0 release verified,no implementation redistribution or evaluation

@@ -23,8 +23,9 @@
     {"id":"08","work":"Intervention shift prediction and identifiability","status":"partial","review":"reviews/20261222T143835Z/CHECKPOINT.md"},
     {"id":"09","work":"Paired public modalities and simulation controls","status":"partial","review":"reviews/20261222T143841Z/CHECKPOINT.md"},
     {"id":"10","work":"Retrospective design policy evaluation","status":"complete","review":"reviews/20261222T143842Z/CHECKPOINT.md"},
-    {"id":"11","work":"Private build and public checkpoint review","status":"pending"}
+    {"id":"11","work":"Private build and public checkpoint review","status":"partial","review":"reviews/20261222T144608Z/CHECKPOINT.md"}
   ],
   "clinical_work": "deferred",
-  "release_approved": false
+  "release_approved": false,
+  "final_review": "reviews/20261222T144608Z/INDEX.csv"
 }

@@ -1,0 +1,6 @@
+sha256sum --quiet -c BASELINE.sha256 passed 38 entries
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -p no:cacheprovider tests passed 24 upstream checks
+Seven supplemental tests passed. Five injected defects detected, zero false alarms across five clean assertions. Paired graph means reconciled.
+Original private tests passed 6/6. New edition tests passed 5/5. Two clean builds had identical PDF, extracted text and quantitative objects.
+All seven pages rendered at 200 dpi. Automated margin, text-overlap, font, vector, citation and warning checks passed. Manual visual inspection remains pending.
+No inference from automated page checks to editorial approval. A graph dependency emitted a deprecation warning.
