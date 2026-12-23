@@ -1,0 +1,95 @@
+{
+  "source_revision": "2498b0b9cdc2fc47020ee31e33be225669afe48c",
+  "protocol_revision": "6ae3e0e81d5d22f0e61f830a4e36b3b3d0ce1b74",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "R4 · Chemistry, causal uncertainty, second apparatus and readiness",
+  "rerun": "set -eu\np=$PWD\ncd \"${PRIVATE_RUN:?}\"\npython \"$p/src/measured_views.py\" views\npython \"$p/src/structural_checks.py\" \"${SACHS_REPLAY:?}/gsp_edges.csv\" structure\ncurl -fsSL --max-filesize 15000000 https://causalchamber.s3.eu-central-1.amazonaws.com/downloadables/wt_bernoulli_v1.zip -o wind.zip\npython \"$p/src/wind_review.py\" wind.zip wind\npython \"$p/src/verify_policy.py\" wind.zip wind\n# Use the two isolated environments and reviewed Zenodo 17841315 v0 code deposit.\n\"${LEGACY_PY:?}\" -I \"$p/src/component_check.py\" legacy apollo.zip ref.npz\n\"${MODERN_PY:?}\" -I \"$p/src/component_check.py\" modern apollo.zip modern.npz\npython \"$p/src/component_check.py\" compare ref.npz modern.npz",
+  "missing": {
+    "paired": {
+      "estimate": null,
+      "reason": "No verified independent animal map"
+    },
+    "latent": {
+      "estimate": null,
+      "reason": "No verified measurement and intervention assumptions"
+    },
+    "renal": {
+      "estimate": null,
+      "reason": "No approved linked longitudinal outcomes"
+    }
+  },
+  "evidence": {
+    "wind": {
+      "status": "complete",
+      "analysis": "internal retrospective",
+      "unit": "command",
+      "seed": 42,
+      "split": "twenty commands",
+      "comparator": "variance",
+      "effect": -0.2847042491,
+      "direction": "lower area",
+      "uncertainty": "fixed split",
+      "limitation": "one apparatus",
+      "output": "wind_policy.csv",
+      "reviewer_verdict": "supported"
+    },
+    "retrieval": {
+      "status": "partial",
+      "analysis": "post hoc",
+      "unit": "target",
+      "seed": 42,
+      "split": "source and scaffold",
+      "comparator": "structure",
+      "effect": -0.02284313251,
+      "direction": "lower AP",
+      "uncertainty": "leave-one-label [-0.03194,-0.01601]",
+      "limitation": "four labels",
+      "output": "view_ablation.csv",
+      "reviewer_verdict": "supported"
+    },
+    "closure": {
+      "status": "complete",
+      "analysis": "simulation",
+      "unit": "trial",
+      "seed": 0,
+      "split": "100 simulations",
+      "comparator": "known system",
+      "effect": 1,
+      "direction": "one missing edge",
+      "uncertainty": "all trials",
+      "limitation": "known permutation",
+      "output": "latent.csv",
+      "reviewer_verdict": "supported"
+    },
+    "parity": {
+      "status": "partial",
+      "analysis": "synthetic",
+      "unit": "joint parameter update",
+      "seed": 42,
+      "split": "fixed",
+      "comparator": "legacy adapter",
+      "effect": 0,
+      "direction": "equal",
+      "uncertainty": "absolute tolerance 1e-9",
+      "limitation": "component only",
+      "output": "parity.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261223T010139Z/CHECKPOINT.md",
+    "reviews/20261223T004644Z/CHECKPOINT.md",
+    "reviews/20261222T231138Z/CHECKPOINT.md",
+    "reviews/20261222T215154Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/component_check.py": "0e8a2e4920d4182128074a95b7f4fe6df6811182b219453c0914d791d177a4ce",
+    "src/measured_views.py": "6281211d989da07d59397c63e458e6ce3ce22d387e9c2b88196fd432cba37e54",
+    "src/readiness.py": "5f2b5d1869c0e6d68539d6fa397bb797937dce5b9077d7d0c9a50e28e069fe37",
+    "src/structural_checks.py": "15444df60b69470aa0fbe2172e4eb1d0353e9a8a3f685f4a65a2e16a7f64e01e",
+    "src/verify_policy.py": "666d0a07293a94ebe6b5595fda4f6a2d65e70c36b9179b66843c1d74a56c4bcd",
+    "src/wind_review.py": "f8fe56fd0c03b3e38430eb7924de7a6fb9296848ce2930f0725e1ed49ceee3f8",
+    "tests/test_synthetic_extensions.py": "6efc80ddcceacb01a2273fedea4871a55ab1bdc5d4cae8705ffada9ca306aea4"
+  }
+}

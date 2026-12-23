@@ -1,0 +1,8 @@
+source,independent_support,coverage,measurement,faithfulness,decision
+Sachs,853 observational rows with cell dependence uncertain,no comprehensive latent map,flow cytometry and log transform,observational equivalence only,no identification of unique DAG
+Parse,shared donor controls,no verified single target mapping,screened pseudobulk,unverified,conditional prediction only
+CD4,pooled conditions share controls,assigned identity is not guaranteed latent intervention,filtered effect estimates with unknown latent dimension,unverified,assignment prediction only
+JUMP and LINCS,linkage by compound,no coverage guarantee,cross-context and selected,unverified,retrieval only
+Paired panels,independent animals unresolved,no intervention family,processed two-view features,unverified,internal transfer only
+Physical,one device per setting,command coverage only,discrete designs,unverified,offline acquisition only
+Renal,no eligible linked sample,unavailable,unavailable,unverified,no model

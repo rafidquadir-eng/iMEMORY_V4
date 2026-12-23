@@ -1,0 +1,8 @@
+record,contrast,unit,reason,access
+GSE96583,six-hour stimulation,patient PBMC,assay timing mismatch,metadata only
+PMC13172048,24-hour stimulation,one paired donor,insufficient replication and matched control evidence,metadata only
+PMC12776526,Parse source,shared upstream study,mirror,exclude
+GSE278572,primary regulatory and effector T cells,28 prioritized targets two donors,selected lineage panel and control comparability unresolved,no bulk access
+Zenodo 23470845,independent candidate,unknown,embargo until 2027-03-05,metadata only
+GSE140203,mouse RNA and ATAC,coherent skin subset required,independent animal linkage and reuse not confirmed,metadata only
+10x ARC 2.0.1,mouse brain RNA and ATAC,animal,independent animal mapping not verified,metadata only

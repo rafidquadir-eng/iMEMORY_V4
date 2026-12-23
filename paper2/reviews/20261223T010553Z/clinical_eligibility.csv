@@ -1,0 +1,8 @@
+cohort,population,specimen,schedule,endpoint,therapy,access,verdict
+GSE200306,LN,renal compartments,repeat biopsy 6 to 15 months,categorical response,unharmonized,metadata,tissue triangulation only
+GSE88884,SLE,blood,baseline,renal endpoint mismatch,unharmonized,metadata,exclude
+GSE113342,renal,renal tissue,flare,not matched,unharmonized,metadata,prior alias conflict
+GSE32591,renal,renal tissue,compartment arrays,not matched,unharmonized,metadata,prior alias conflict
+TULIP-LN NCT02547922,randomized LN trial,baseline serum and urine with overlap unknown,baseline and scheduled week 24,24h UPCR mg/mg with primary endpoint week 52,background MMF and steroids with randomized add-on,Vivli controlled application,need actual visit and modality linkage plus rights
+BLISS-LN,urine study subset,urine,baseline and weeks 24 and 52,response classified week 52,randomized treatment plus background therapy,approval unresolved,verify paired baseline assays and exact UPCR units and follow-up
+AMP,unverified,unverified,unverified,unverified,unverified,controlled,paused

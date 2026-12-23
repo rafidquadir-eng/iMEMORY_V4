@@ -1,0 +1,5 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Diversity beat variance in the secondary comparison,evidence.json,wind,variance,lower area,fixed split,one apparatus,supported
+Typed retrieval trailed structure,evidence.json,retrieval,structure,lower AP,"leave-one-label [-0.03194,-0.01601]",four labels,supported
+Transitive reduction missed redundant direct edge,evidence.json,closure,known system,one missing edge,all trials,known permutation,supported
+Adapted encoder and decoder agree across CPU versions,evidence.json,parity,legacy adapter,equal,absolute tolerance 1e-9,component only,supported

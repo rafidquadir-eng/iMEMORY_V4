@@ -1,0 +1,9 @@
+case,closure_errors,reduction_errors,reversed,exact_closure
+oracle,0.01,0.0,0.0,0.99
+rank_loss,1.01,1.99,0.0,0.0
+mixed,0.02,0.02,0.01,0.98
+uncovered,1.01,1.99,0.0,0.0
+two_targets,2.0,2.0,0.0,0.0
+cancellation,0.99,1.0,0.0,0.01
+redundant,0.0,1.0,0.0,1.0
+thin_support,0.0,0.0,0.0,1.0

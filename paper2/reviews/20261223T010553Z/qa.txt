@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -B src/run_cycle_checks.py with matched historical board. Raw discovery retains six board mismatch failures.
+63 previous current tests plus six synthetic tests. Observational enumeration and policy verification passed. pgmpy deprecation retained. Legacy runtime initially lacked packaging for version comparison. No clinical or historical access. Human review pending.

@@ -1,0 +1,7 @@
+stage,size,max_abs,within_tolerance
+input,384,0.0,True
+initial,1044,0.0,True
+output,528,0.0,True
+grad,1428,0.0,True
+step,1044,0.0,True
+curve,101,2.220446049250313e-16,True
