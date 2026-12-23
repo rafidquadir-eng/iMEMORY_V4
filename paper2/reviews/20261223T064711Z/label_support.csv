@@ -1,0 +1,8 @@
+pool,compounds,measured,positive,negative,unknown,eligible,spare_positive,spare_both
+overlap,1693,1056,3907,5414,163365,55,55,54
+multisite,1134,664,2166,2974,110528,42,40,40
+clean,669,378,1147,1671,65420,26,25,25
+single,101,101,101,175,10026,0,0,0
+gallery,200,200,200,367,19833,4,4,4
+query,51,51,51,96,5055,0,0,0
+cluster_train,200,200,200,367,19833,4,4,4

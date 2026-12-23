@@ -1,0 +1,4 @@
+model,queries,eligible,labels,active,inactive,unknown,macro_AP
+structure,51,27,4,1331,815,8054,0.5645365761288215
+morphology,51,27,4,1331,815,8054,0.533471973851381
+rank_fusion,51,27,4,1331,815,8054,0.5273613036958105

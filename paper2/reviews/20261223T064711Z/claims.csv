@@ -1,0 +1,16 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+shared_plate relative MSE gain for cp,evidence.json,shared_plate_cp,mean,lower error,2000 fixed-fit component resamples,preprocessed A549 panels only,supported
+shared_plate relative MSE gain for fusion,evidence.json,shared_plate_fusion,mean,lower error,2000 fixed-fit component resamples,preprocessed A549 panels only,supported
+shared_plate relative MSE gain for graph,evidence.json,shared_plate_graph,fusion,higher error,2000 fixed-fit component resamples,preprocessed A549 panels only,supported
+plate_first relative MSE gain for cp,evidence.json,plate_first_cp,mean,lower error,2000 fixed-fit component resamples,preprocessed A549 panels only,supported
+plate_first relative MSE gain for fusion,evidence.json,plate_first_fusion,mean,lower error,2000 fixed-fit component resamples,preprocessed A549 panels only,supported
+plate_first relative MSE gain for graph,evidence.json,plate_first_graph,fusion,higher error,2000 fixed-fit component resamples,preprocessed A549 panels only,supported
+matrix_CD14 familiar calibrated gain percent,evidence.json,matrix_CD14familiar,zero,lower error,delete one donor or exposure and refit,"six familiar panel stimuli, no independent confirmation",supported
+matrix_CD14 joint calibrated gain percent,evidence.json,matrix_CD14joint,zero,higher error,delete one donor or exposure and refit,"six familiar panel stimuli, no independent confirmation",supported
+exact_B familiar calibrated gain percent,evidence.json,exact_Bfamiliar,zero,lower error,delete one donor or exposure and refit,"six familiar panel stimuli, no independent confirmation",supported
+exact_B joint calibrated gain percent,evidence.json,exact_Bjoint,zero,lower error,delete one donor or exposure and refit,"six familiar panel stimuli, no independent confirmation",supported
+matrix_CD14 recognition accuracy,evidence.json,matrix_CD14,1/6,above,2000 within-donor permutations,requires treated measurements,supported
+exact_B recognition accuracy,evidence.json,exact_B,1/6,above,2000 within-donor permutations,requires treated measurements,supported
+Relative graph excess downstream MSE,evidence.json,CD4,selected shrinkage,higher error,conditional point estimate,only 34 graph predictions per context,supported
+late macro AP difference,evidence.json,late,morgan,positive,1754 complete draws of 2000,"47 observed endpoint pairs, conditional",supported
+graph macro AP difference,evidence.json,graph,disabled,negative,1754 complete draws of 2000,"47 observed endpoint pairs, conditional",supported

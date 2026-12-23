@@ -1,0 +1,5 @@
+stratum,targets,descriptors,blank,exact_train_match,degree_min,degree_mean,degree_max,direct_removed,unique_context1,unique_context2,unique_context3
+overall,192,34,128,41,0,1.46875,13,459,34,34,34
+linked,64,33,0,41,1,4.40625,13,144,33,33,33
+family_out,64,1,64,0,0,0.0,0,159,1,1,1
+no_group,64,1,64,0,0,0.0,0,156,1,1,1

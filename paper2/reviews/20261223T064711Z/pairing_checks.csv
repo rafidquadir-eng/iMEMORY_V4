@@ -1,0 +1,5 @@
+site,gate,train,test,shared_clusters,query_clusters,eligible,max_tanimoto
+test,scaffold,200,51,0,45,4,0.4626865671641791
+test,cluster,200,51,0,45,4,0.4626865671641791
+same,scaffold,200,51,0,45,4,0.4626865671641791
+same,cluster,200,51,0,45,4,0.4626865671641791

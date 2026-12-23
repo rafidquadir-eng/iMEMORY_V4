@@ -1,0 +1,11 @@
+purge_plates,fold,train,test
+True,0,0,245
+True,1,0,267
+True,2,0,257
+True,3,0,339
+True,4,0,247
+False,0,1110,245
+False,1,1088,267
+False,2,1098,257
+False,3,1016,339
+False,4,1108,247
