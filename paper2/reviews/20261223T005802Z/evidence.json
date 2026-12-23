@@ -1,0 +1,58 @@
+{
+  "source_revision": "6ae3e0e81d5d22f0e61f830a4e36b3b3d0ce1b74",
+  "protocol_revision": "6ae3e0e81d5d22f0e61f830a4e36b3b3d0ce1b74",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "R3 · New assignments in a pooled immune release",
+  "rerun": "set -eu\np=$PWD\ncd \"${NEW_PRIVATE_DIR:?}\"\n# Complete R2 metadata and split first. Attach the original 96 training slices in train.\nrev=6ae3e0e81d5d22f0e61f830a4e36b3b3d0ce1b74\nexport OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\nfor step in fit predict seal; do python \"$p/src/intervention_models.py\" \"$step\" \"$rev\"; done\npython \"$p/src/panel.py\" test\nfor step in score verify; do python \"$p/src/independent_score.py\" \"$step\" \"$rev\"; done\npython \"$p/src/verify_forecast.py\"",
+  "missing": {
+    "external": {
+      "estimate": null,
+      "reason": "No independent experiment"
+    },
+    "identification": {
+      "estimate": null,
+      "reason": "No single latent target or coverage guarantee"
+    }
+  },
+  "evidence": {
+    "primary": {
+      "status": "partial",
+      "analysis": "prospectively specified internal transfer",
+      "unit": "assignment",
+      "seed": 42,
+      "split": "192 identities",
+      "comparator": "shrunken mean",
+      "effect": -0.003087085578,
+      "direction": "lower relative gain",
+      "uncertainty": "conditional [-0.00454944,-0.00158076]",
+      "limitation": "shared controls and upstream selection",
+      "output": "crosscheck.csv",
+      "reviewer_verdict": "supported"
+    },
+    "context": {
+      "status": "partial",
+      "analysis": "sensitivity",
+      "unit": "assignment",
+      "seed": 42,
+      "split": "identity and context",
+      "comparator": "shrunken mean",
+      "effect": -0.00370584284,
+      "direction": "lower relative gain",
+      "uncertainty": "conditional [-0.005033,-0.002387]",
+      "limitation": "unsupported context averaged",
+      "output": "forecast.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261223T005113Z/CHECKPOINT.md",
+    "reviews/20261222T230648Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/independent_score.py": "d2b765024be3534bb1309dbc8c61e7003432c8472a76cc1edb2f387f46da44fc",
+    "src/intervention_models.py": "0d0c5410b8ceff6bca1d7fe14af209aa3b6cbbafee1addb1c5968fa044635be1",
+    "src/verify_forecast.py": "ffc41436c894eca360f099796426d6eb3e121618dbf81d778f82d497772c1974",
+    "tests/test_forecast_contract.py": "9d81fd7d3d4e7f8c852de7a9d4b2fa2ac543c4f2acaea998b9ccf6b20bb6d60b"
+  }
+}

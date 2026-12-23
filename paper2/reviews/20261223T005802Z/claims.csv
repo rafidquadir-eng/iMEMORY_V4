@@ -1,0 +1,3 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Typed messages increased internal error relative to selected shrinkage,evidence.json,primary,shrunken mean,lower relative gain,"conditional [-0.00454944,-0.00158076]",shared controls and upstream selection,supported
+Also holding out context did not rescue graph prediction,evidence.json,context,shrunken mean,lower relative gain,"conditional [-0.005033,-0.002387]",unsupported context averaged,supported
