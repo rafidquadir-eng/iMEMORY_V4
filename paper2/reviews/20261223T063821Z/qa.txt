@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -B src/run_cycle_checks.py with matched historical board. Raw discovery retains six board mismatch failures.
+78 current, 7 historical passed. Six known raw failures, 19 warnings. Independent source inventory and synthetic rerun byte-identical. No figure.

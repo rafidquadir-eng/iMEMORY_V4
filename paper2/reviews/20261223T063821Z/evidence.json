@@ -1,0 +1,70 @@
+{
+  "source_revision": "9f8d67cecafcad1f6448c2e040f79e9ede0a56cc",
+  "protocol_revision": "9f8d67cecafcad1f6448c2e040f79e9ede0a56cc",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "S3 · Search certification fails and A549 transfer protocol freezes",
+  "rerun": "export PYTHONHASHSEED=42 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\nfor bank in tune pilot audit; do python src/search_calibration.py \"$bank\" \"${OUT:?}/$bank.csv\"; cmp \"$OUT/$bank.csv\" \"reviews/20261223T063821Z/$bank.csv\"; done\npython src/environment_audit.py \"${SACHS_ZIP:?}\" \"$OUT/env\"\nfor f in \"$OUT\"/env/*.csv; do cmp \"$f\" \"reviews/20261223T063821Z/$(basename \"$f\")\"; done",
+  "missing": {
+    "transport": {
+      "estimate": null,
+      "reason": "no eligible linked cohort"
+    },
+    "empirical_direction": {
+      "estimate": null,
+      "reason": "context alignment unresolved"
+    }
+  },
+  "evidence": {
+    "latent": {
+      "status": "reproduced",
+      "analysis": "simulation",
+      "unit": "sample pair",
+      "seed": "1300000–1300999",
+      "split": "latent",
+      "comparator": "prospective gate",
+      "effect": 0.551,
+      "direction": "above",
+      "uncertainty": "exact bounds with 90-way protection",
+      "limitation": "scenario specific",
+      "output": "audit.csv",
+      "reviewer_verdict": "supported"
+    },
+    "small": {
+      "status": "reproduced",
+      "analysis": "simulation",
+      "unit": "sample pair",
+      "seed": "1300000–1300999",
+      "split": "small",
+      "comparator": "prospective gate",
+      "effect": 0.221,
+      "direction": "below",
+      "uncertainty": "exact bounds with 90-way protection",
+      "limitation": "scenario specific",
+      "output": "audit.csv",
+      "reviewer_verdict": "supported"
+    },
+    "cut": {
+      "status": "reproduced",
+      "analysis": "simulation",
+      "unit": "sample pair",
+      "seed": "1300000–1300999",
+      "split": "cut",
+      "comparator": "prospective gate",
+      "effect": 0.936,
+      "direction": "above",
+      "uncertainty": "exact bounds with 90-way protection",
+      "limitation": "scenario specific",
+      "output": "audit.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261223T063338Z/CHECKPOINT.md",
+    "reviews/20261223T010553Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/environment_audit.py": "8d262cda9bfee12e0f55273790deaa472f4e94518bf07ce7df103ec3e8c560a7",
+    "tests/test_environment_audit.py": "878372983057f03659e630a154d34ff6775e10bd215e6dc6686391816392d2cd"
+  }
+}
