@@ -1,0 +1,3 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Current suite at preceding revision,evidence.json,suite,71 prior,expanded,exact inventory,six known raw historical failures remain,supported
+Independent clinical or causal publication evidence,evidence.json,ready,scientific gates,unresolved,not estimable,"permissions, novelty and identification unmet",unsupported

@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -B src/run_cycle_checks.py with matched historical board. Raw discovery retains six board mismatch failures.
+Plan checkout 71 current, seven matched legacy. Expanded 122 current, seven matched legacy. Default discovery 122 passes, six known board failures. Nineteen warnings include historical convergence warnings and dependency deprecation. Separate owner harness 11 of 11, included in the 122. CPU graph parity and saved-state checks passed separately. No CUDA result. Private vector gap reports rebuilt twice, all four pages reviewed at 200 dpi. No restricted material or figures included.
