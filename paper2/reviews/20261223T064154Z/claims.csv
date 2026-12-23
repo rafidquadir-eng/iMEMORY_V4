@@ -1,0 +1,3 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+No complete morphology profiles at the selected dose,evidence.json,empty,all 1212 features,below,census,provider feature selection varies by plate,supported
+Masked toy MSE contrast,evidence.json,fixture,ridge less mean,lower,hand calculation,no custody or empirical interpretation,supported
