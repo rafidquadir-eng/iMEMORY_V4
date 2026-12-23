@@ -1,0 +1,201 @@
+{
+  "source_revision": "0df04073dc4208c872e5fdaabf13c530329c5720",
+  "protocol_revision": "3a22111665710b3376b366a7a60a0d69e9bbf78d",
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "S4–S5 · Paired transfer, graph controls and eligibility decisions",
+  "rerun": "export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=42 CUBLAS_WORKSPACE_CONFIG=:4096:8\npython src/synthetic_audit.py >\"${OUT:?}/synthetic_result.json\"\npython src/orchestrate.py >\"$OUT/cards.json\"\npython src/latent_checks.py \"$OUT/latent_audit.csv\"\npython src/paired_smoke.py \"$OUT/smoke.csv\"\npython src/paired_transfer.py \"${PILOT:?}\" \"$OUT/paired\"\npython src/apparatus_design.py \"$PWD\" \"${LIGHT:?}\" \"${WIND:?}\" \"$OUT/design.csv\"\n(unset PYTHONPATH; \"${TORCH_PY:?}\" -B src/check_episode_graph.py && \"$TORCH_PY\" -B src/episode_graph.py \"$OUT/typed\")\nfor f in \"$OUT\"/{synthetic_result.json,latent_audit.csv,smoke.csv,paired/*.csv,design.csv,typed/typed_scores.csv}; do cmp \"$f\" \"reviews/20261223T065408Z/$(basename \"$f\")\"; done\n# Optional connected public metadata check\npython src/sdy_catalog.py \"$OUT/catalog.json\"",
+  "missing": {
+    "CUDA": {
+      "estimate": null,
+      "reason": "unavailable"
+    },
+    "APOLLO": {
+      "estimate": null,
+      "reason": "no end-to-end reference parity"
+    },
+    "LN": {
+      "estimate": null,
+      "reason": "clinical inputs ineligible"
+    }
+  },
+  "evidence": {
+    "clinical": {
+      "status": "blocked",
+      "analysis": "eligibility",
+      "unit": "episode",
+      "seed": null,
+      "split": "unknown",
+      "comparator": "clinical baseline",
+      "effect": null,
+      "direction": "unresolved",
+      "uncertainty": "unavailable",
+      "limitation": "no approved files",
+      "output": "source_review.md",
+      "reviewer_verdict": "unsupported"
+    },
+    "fixture": {
+      "status": "complete",
+      "analysis": "synthetic",
+      "unit": "combination",
+      "seed": null,
+      "split": "generated",
+      "comparator": "independent implementation",
+      "effect": 120,
+      "direction": "agreement",
+      "uncertainty": "exact",
+      "limitation": "no clinical import",
+      "output": "synthetic_result.json",
+      "reviewer_verdict": "supported"
+    },
+    "typed": {
+      "status": "complete",
+      "analysis": "synthetic",
+      "unit": "seed",
+      "seed": "680–684",
+      "split": "48 episodes per seed",
+      "comparator": "fusion",
+      "effect": 0.3524682283401489,
+      "direction": "higher",
+      "uncertainty": "paired seed range",
+      "limitation": "toy topology",
+      "output": "typed_scores.csv",
+      "reviewer_verdict": "supported"
+    },
+    "mixed": {
+      "status": "complete",
+      "analysis": "synthetic",
+      "unit": "seed",
+      "seed": "680–684",
+      "split": "mixed base",
+      "comparator": "ridge",
+      "effect": 0.57436404,
+      "direction": "lower",
+      "uncertainty": "seed range includes sign reversal",
+      "limitation": "not reference APOLLO",
+      "output": "smoke.csv",
+      "reviewer_verdict": "supported"
+    },
+    "light": {
+      "status": "complete",
+      "analysis": "retrospective",
+      "unit": "partition",
+      "seed": null,
+      "split": "all 9240",
+      "comparator": "random mixture",
+      "effect": 0.3768668443,
+      "direction": "lower",
+      "uncertainty": "exact random expectation",
+      "limitation": "one device",
+      "output": "design.csv",
+      "reviewer_verdict": "supported"
+    },
+    "wind": {
+      "status": "complete",
+      "analysis": "retrospective",
+      "unit": "command",
+      "seed": 42,
+      "split": "one held grid",
+      "comparator": "diversity",
+      "effect": 1.435157514,
+      "direction": "higher",
+      "uncertainty": "conditional only",
+      "limitation": "one device",
+      "output": "design.csv",
+      "reviewer_verdict": "supported"
+    },
+    "confounding": {
+      "status": "complete",
+      "analysis": "synthetic",
+      "unit": "seed",
+      "seed": "680–684",
+      "split": "shifted root",
+      "comparator": "independent noise",
+      "effect": 0.18196864021777437,
+      "direction": "higher",
+      "uncertainty": "five seed mean",
+      "limitation": "known graph",
+      "output": "latent_audit.csv",
+      "reviewer_verdict": "supported"
+    },
+    "pc_ridge": {
+      "status": "partial",
+      "analysis": "exposed cross-assay",
+      "unit": "perturbation ID",
+      "seed": "680–684",
+      "split": "plate first",
+      "comparator": "partial",
+      "effect": -0.009531626215,
+      "direction": "lower",
+      "uncertainty": "fixed-fit bootstrap over chemical clusters",
+      "limitation": "one A549 setting",
+      "output": "cross_view.csv",
+      "reviewer_verdict": "supported"
+    },
+    "joint": {
+      "status": "partial",
+      "analysis": "exposed cross-assay",
+      "unit": "perturbation ID",
+      "seed": "680–684",
+      "split": "plate first",
+      "comparator": "partial",
+      "effect": 0.004078810156,
+      "direction": "higher",
+      "uncertainty": "fixed-fit bootstrap over chemical clusters",
+      "limitation": "one A549 setting",
+      "output": "cross_view.csv",
+      "reviewer_verdict": "supported"
+    },
+    "shuffled": {
+      "status": "partial",
+      "analysis": "exposed cross-assay",
+      "unit": "perturbation ID",
+      "seed": "680–684",
+      "split": "plate first",
+      "comparator": "partial",
+      "effect": 0.05990671051,
+      "direction": "higher",
+      "uncertainty": "fixed-fit bootstrap over chemical clusters",
+      "limitation": "one A549 setting",
+      "output": "cross_view.csv",
+      "reviewer_verdict": "supported"
+    },
+    "pls": {
+      "status": "partial",
+      "analysis": "exposed cross-assay",
+      "unit": "perturbation ID",
+      "seed": "680–684",
+      "split": "plate first",
+      "comparator": "partial",
+      "effect": -0.006194299701,
+      "direction": "lower",
+      "uncertainty": "fixed-fit bootstrap over chemical clusters",
+      "limitation": "one A549 setting",
+      "output": "cross_view.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261223T064711Z/CHECKPOINT.md",
+    "reviews/20261223T063821Z/CHECKPOINT.md",
+    "reviews/20261223T010553Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/apparatus_design.py": "bf54e4bc5d5eeb86d284b6e4a1f3e8586ddfadeffe9e3330c717fe8de22dfeb6",
+    "src/check_episode_graph.py": "6d7229c77c740563d22070dc0057083dd23c30cb3b4f90aca753da4e99774f5c",
+    "src/episode_graph.py": "fcca17ae4cfb5f0315536286907ada3808c24eda9636a03ddf806a18d97897ee",
+    "src/latent_checks.py": "2fe2702f8d2b4885ac5fc915e5e0ef68c81fc25006b2f1f8cc3289b25b9d8a8c",
+    "src/orchestrate.py": "ff0ba7ef1085a4913576e5039197169b524d7cbfb123e68540110dc4beb6a1cb",
+    "src/paired_smoke.py": "156037c30deb35c2875a5831bf668c2cde327fec04a8521f2ba68936ed8a1cc5",
+    "src/paired_transfer.py": "6c83d1cebe3abbb576c42dda47a683b24e73e03eeb11b44d77c344f41ef4dd2f",
+    "src/sdy_catalog.py": "4d034141d1bf62546ece710af70a914afc7354e0bb8b5d0d871727e9bd90b406",
+    "src/synthetic_audit.py": "fa22364532dd566504349575e1cdb6344e3f2a71e911478768ad90a6b5ba3b89",
+    "src/verify_sdy.py": "e8abf2530e40740660755f16e9e1e4732bcd5784845289d425f2ffebbf3ae45a",
+    "tests/test_apparatus_design.py": "dae4dc5a64b87c7efa98e482090f6f974de3867d3c0d8b729851646badce900d",
+    "tests/test_latent_checks.py": "ee0057d017a02d9fecac79e5c8151aaa45e789c524cfdce7d7d307f988e74b58",
+    "tests/test_paired_smoke.py": "9737b467f8ec7e563a43916a33983b0518e1246381175056e75667fec87435fb",
+    "tests/test_paired_transfer.py": "ba021dc5e6b6506734b730faa27971cd4cfe5405ae28895519a3bf3f9022956f",
+    "tests/test_sdy_chain.py": "be54bbfa8397e978956d44a98432a859feb6deab826ae9a0a901d3a0cfdc5674",
+    "tests/test_synthetic_audit.py": "587140bb145ac037d02b7f8aea41d3dac5254e545c1782dccbb766754c30a971"
+  }
+}

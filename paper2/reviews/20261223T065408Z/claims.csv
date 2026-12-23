@@ -1,0 +1,12 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Feasible renal prognosis study,evidence.json,clinical,clinical baseline,unresolved,unavailable,no approved files,unsupported
+SQL and set overlap counts agreed,evidence.json,fixture,independent implementation,agreement,exact,no clinical import,supported
+Two-layer graph excess MSE,evidence.json,typed,fusion,higher,paired seed range,toy topology,supported
+Partial sharing mean MSE,evidence.json,mixed,ridge,lower,seed range includes sign reversal,not reference APOLLO,supported
+Light policy MSE area,evidence.json,light,random mixture,lower,exact random expectation,one device,supported
+Wind policy MSE area,evidence.json,wind,diversity,higher,conditional only,one device,supported
+Mean oracle-topology MSE with shared noise,evidence.json,confounding,independent noise,higher,five seed mean,known graph,supported
+MSE difference for pc_ridge,evidence.json,pc_ridge,partial,lower,fixed-fit bootstrap over chemical clusters,one A549 setting,supported
+MSE difference for joint,evidence.json,joint,partial,higher,fixed-fit bootstrap over chemical clusters,one A549 setting,supported
+MSE difference for shuffled,evidence.json,shuffled,partial,higher,fixed-fit bootstrap over chemical clusters,one A549 setting,supported
+MSE difference for pls,evidence.json,pls,partial,lower,fixed-fit bootstrap over chemical clusters,one A549 setting,supported

@@ -1,0 +1,1 @@
+{"agreement": true, "authorization": "unavailable", "clinical_estimate": null, "comparisons": 120, "import_enabled": false, "inventory": {"distinct_per_version": 2, "duplicate_bytes": 2, "external": 1, "failed_transfer": 1, "missing": 1, "unapproved": 1, "unsupported": 1, "verified_objects": 4}, "scope": "synthetic_only", "technical_collapse_verified": true}

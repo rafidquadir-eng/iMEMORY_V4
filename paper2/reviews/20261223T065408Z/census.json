@@ -1,0 +1,25 @@
+{
+  "assays_sha": "7b278490222df5a227dab6daaebd43ee81a4cf6ecea3b3e59fc015feb9a0445e",
+  "current": "DR58",
+  "eligible_units": null,
+  "experiments": 11,
+  "file_catalog_entries": 5,
+  "initial": "DR24",
+  "receipt_verified": false,
+  "rna_title_tokens": {
+    "blood": 0,
+    "kidney": 0,
+    "pbmc": 0,
+    "renal": 2,
+    "skin": 0,
+    "urine": 0
+  },
+  "studyfile_sha": "14ab85a979b2ccc070684f5cac91bc96a945e869e5ac516de2ec7b59525621e7",
+  "summary_sha": "bd2cb36aaf2628261ba103b268c0a907e99893168b55c3c69eb448be1ed35d13",
+  "techniques": {
+    "CyTOF": 5,
+    "Flow Cytometry": 2,
+    "Protein microarray": 1,
+    "RNA sequencing": 3
+  }
+}

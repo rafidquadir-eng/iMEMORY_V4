@@ -1,0 +1,6 @@
+fold,train,held,training_batches,pls_warnings,shuffled_fraction,training_response_retained
+0,917,273,20,0,1,0.3539754766
+1,891,272,20,0,1,0.3503120525
+2,898,274,20,0,1,0.3321974481
+3,931,263,20,0,1,0.3591206661
+4,919,273,20,0,1,0.3496423211

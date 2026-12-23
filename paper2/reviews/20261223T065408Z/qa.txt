@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -B src/run_cycle_checks.py with matched historical board. Raw discovery retains six board mismatch failures.
+122 current and seven historical tests passed. Six known default failures and 19 warnings. CPU graph check via separate Python 3.12.3 and torch 2.6.0+cpu. No accelerator pass or device extrapolation. No reference-code redistribution. Independent least squares and direct score checks. Historical raw failures retained. No manuscript figures included.
