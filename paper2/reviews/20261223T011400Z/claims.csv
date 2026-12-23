@@ -1,0 +1,4 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Additional control totals also disagree,evidence.json,qc,matrix totals,mismatches,12 of 12,same release,supported
+Tanh translation beat the shuffled simulation mean,evidence.json,paired,shuffled,lower mean,three seeds only,optimizer warnings,supported
+No incremental detections in concealed challenge,evidence.json,agency,script,tie,descriptive,nonindependent arms,supported

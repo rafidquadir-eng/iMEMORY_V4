@@ -1,0 +1,15 @@
+source,version,reference,checked,immutable_reference,attribution,rights,software,mode,linkage,export
+JUMP Gallery,1819876,https://registry.opendata.aws/cellpainting-gallery/,2026-12-23,C1 input_hashes,Chandrasekaran et al,CC0 and BSD metadata,local,development,keys,aggregates
+JUMP filtered,20142386,https://doi.org/10.5281/zenodo.20142386,2026-12-23,C1 input_hashes,JUMP consortium,CC0,local,replay,exact,aggregates
+JUMP annotations,21800106,https://doi.org/10.5281/zenodo.21800106,2026-12-23,C1 input_hashes and MitoTox MD5 6c86f7ad63836ca2c662744fe013e54d,JUMP and ChEMBL 33,CC BY-SA 3.0,local,development,keys,attributed share alike
+Broad,20200324,https://doi.org/10.1038/nm.4306,2026-12-23,prior plan Section 5 digests,Corsello et al,noncommercial confirmed,local,replay,exact,aggregate only
+LINCS I,GSE92742,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742,2026-12-23,C1 input_hashes,Broad LINCS,release policy,local,screen,exact,coverage
+LINCS II,GSE70138,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70138,2026-12-23,C1 input_hashes,Broad LINCS,release policy,local,screen,exact,coverage
+Parse,20260203,https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/,2026-12-23,dbf70ac701313ed6c8ae833d0f2d1d20-742,Parse Biosciences,CC BY-NC 4.0 confirmed,local,development,within study,aggregate only
+CZI,processed v1.0,https://doi.org/10.1016/j.cell.2026.08.002,2026-12-23,c9ff52fcc6d6ce8a387a76dc757a5b97-2002,Zhu et al,MIT and platform policy,author MIT,internal test,assignment,aggregate only
+HGNC,complete set,https://www.genenames.org/download/statistics-and-files/,2026-12-23,C1 input_hashes,HGNC,CC0,local,descriptor,groups,aggregate
+Sachs,observational and interventions,https://doi.org/10.1126/science.1105809,2026-12-23,WP03 replay pins,Sachs et al,benchmark only,local,replay,no,prior estimates
+CCA,1.2.2,https://cran.r-project.org/package=CCA,2026-12-23,20261222T202544Z sources,Martin and INRA,package GPL >=2,local,development,animal order,aggregate
+APOLLO,v0,https://zenodo.org/records/17841315,2026-12-23,3d4bd739af96675fce2eb0c005757fcab91cdc0772ea175397c79bb54297814e,Zhang et al,no data used,deposit CC BY 4.0 excluding unresolved components,adapted synthetic,no,aggregate
+Light,lt_interventions_standard_v1,https://doi.org/10.1038/s42256-024-00964-x,2026-12-23,476664d024f88e8b7640998bb5e9ee33,Gamella et al,CC BY 4.0,local,replay,command,aggregate
+Wind,wt_bernoulli_v1,https://doi.org/10.1038/s42256-024-00964-x,2026-12-23,00d6abbdf42ed953ca94dc107067ea56,Gamella et al,CC BY 4.0,MIT generator,internal test,command,aggregate

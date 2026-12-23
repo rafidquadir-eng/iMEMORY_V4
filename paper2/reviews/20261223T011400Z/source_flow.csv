@@ -1,0 +1,18 @@
+release,unit,eligible_or_screened,actual_scope,exclusion_or_gap
+JUMP filtered,profiles,6149 chemicals and 2318 CRISPR and 1711 ORF,development replay,selected upstream
+Broad 20200324,compounds,384 matched and 142 single strings,55 retrievable across 23 labels,conditional on gallery
+JUMP unselected,wells,3840 with 320 vehicle,200 gallery plus 57 validation and 51 test,10 plates in two sources
+JUMP measured,query labels,27 of 51,4 retained labels,8054 of 10200 pairs unknown
+LINCS delta,instances,49216,978 features of which 785 match release landmark flags,no locked query match
+LINCS catalogues,chemical keys,1693,1134 multisite then 669 screened,101 single active and 17 recurrent labels
+MitoTox,keys,1376,250 common with JUMP and LINCS,no same-well viability proof
+Parse CD14,complete blocks,1 of 12,12 sensitivity only,20 discrepancies in 84
+Parse B,complete blocks,8 of 12,8 strict and 12 sensitivity,4 discrepancies in 84
+Parse PBS extra,controls,12,arithmetic only,all totals disagree
+CZI prior,assignments,128,96 train and 32 development,pooled settings
+CZI new,assignments,8779,192 internal and 8587 unused,shared release
+Sachs,observational rows,853,seven adjacencies at 0.01,no compelled direction
+Nutrimouse,ordered observations,40,5 diet blocks,animal and batch keys unresolved
+APOLLO,synthetic inputs,48,component only,independent empirical pairing unresolved
+Light,actuators,11,9240 partitions,shared device
+Wind,nonzero commands,100,3 initial 77 available 20 test,shared device
