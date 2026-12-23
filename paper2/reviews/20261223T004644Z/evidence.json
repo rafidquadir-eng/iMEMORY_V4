@@ -1,0 +1,74 @@
+{
+  "source_revision": "363459383888190b7d917e36eb55078a7fbda5d3",
+  "protocol_revision": null,
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "R0–R1 · Recovery and retrospective checks",
+  "rerun": "set -eu\numask 077\n# Store an original run_cycle_checks.py log at plan revision 3634593 in BASE_LOG.\npython -B src/run_cycle_checks.py > \"${NEW_LOG:?}\"\npython -B src/verify_completion.py \"${BASE_LOG:?}\" \"$NEW_LOG\"\np=$PWD\ncd \"${PRIVATE_RUN:?}\"\n# C1 input files, MitoTox from Zenodo 21800106 as mito.parquet, reviewed light ZIP and private Parse cache.\npython \"$p/src/cohort.py\"\npython \"$p/src/retrieval.py\" prepare\npython \"$p/src/chemical_overlap.py\" chemical\npython \"$p/src/library_audit.py\" libraries\npython \"$p/src/offline_extension.py\" \"$p\" \"${LIGHT_ZIP:?}\" policy",
+  "missing": {
+    "primary": {
+      "estimate": null,
+      "reason": "CD14 eligibility fails"
+    },
+    "expression": {
+      "estimate": null,
+      "reason": "no qualified indexed expression overlap"
+    }
+  },
+  "evidence": {
+    "chem": {
+      "status": "reproduced",
+      "analysis": "retrospective",
+      "unit": "key",
+      "seed": null,
+      "split": "exact",
+      "comparator": "prior audit",
+      "effect": 1693,
+      "direction": "matches",
+      "uncertainty": "count",
+      "limitation": "metadata only",
+      "output": "scaffold_flow.csv",
+      "reviewer_verdict": "supported"
+    },
+    "parse": {
+      "status": "partial",
+      "analysis": "post hoc",
+      "unit": "donor and exposure",
+      "seed": 42,
+      "split": "six exposures",
+      "comparator": "same exposure",
+      "effect": 0.01953620056,
+      "direction": "higher alternative error",
+      "uncertainty": "conditional [0.01536,0.02478]",
+      "limitation": "reported totals disagree",
+      "output": "matched_familiarity.csv",
+      "reviewer_verdict": "supported"
+    },
+    "policy": {
+      "status": "complete",
+      "analysis": "retrospective",
+      "unit": "partition",
+      "seed": null,
+      "split": "enumerated",
+      "comparator": "random",
+      "effect": -0.1974921842,
+      "direction": "lower",
+      "uncertainty": "exact partition mean",
+      "limitation": "one apparatus",
+      "output": "policy_risk.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T232619Z/CHECKPOINT.md",
+    "reviews/20261222T230004Z/CHECKPOINT.md",
+    "reviews/20261222T231138Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/chemical_overlap.py": "cb5063bb234127e558d85729b076ad737ed68e7413e8602ba19ef229e2af62ed",
+    "src/library_audit.py": "8e08a00f4d67227e63896983822b8665b60eb55674c82a56774b787426042151",
+    "src/offline_extension.py": "4f9a8c34edca926c2cda9ef021f0ce7d7deb79d889bada399df3a48b9fba9d35",
+    "src/verify_completion.py": "6dd91371cd7cf62746006a6b7a93720cd717087834c3e8ae1e042b0e0e51cb7b",
+    "tests/test_completion.py": "8179ad43e0074360f21ba4bfc720d76e767569c05de41b6c2ea2dc45b8d62f90"
+  }
+}

@@ -1,0 +1,4 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Catalogue overlap confirmed,evidence.json,chem,prior audit,matches,count,metadata only,supported
+Equal-budget CD14 gap on the matrix sensitivity,evidence.json,parse,same exposure,higher alternative error,"conditional [0.01536,0.02478]",reported totals disagree,supported
+Variance beats random in exhaustive mean,evidence.json,policy,random,lower,exact partition mean,one apparatus,supported
