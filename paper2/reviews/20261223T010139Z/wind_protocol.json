@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "task": "wind-secondary",
+  "date": "2026-12-23",
+  "question": "Does variance sampling reduce integrated prediction error compared with uniform or diversity acquisition on a second apparatus?",
+  "source": "Gamella et al. wt_bernoulli_v1 CC BY 4.0, MD5 00d6abbdf42ed953ca94dc107067ea56, generators MIT commit c2b307036446b8d3ca173e9f41ff465b7111819a",
+  "exposure": "Protocol, variables and source descriptions only. Shared account. Internal descriptive extension. No directional confirmation.",
+  "design": "Equal fan commands in random_loads_both. Require 2000 flags with 100 readings per flag. Fans_off control 5000 readings. Check finite equal loads within flag and pressure channels. Stop on support failure. Estimated maximum 101 command groups from rounding. Use integers 1 to 100 with >=3 flags. Require >=75 groups. Zero excluded.",
+  "endpoint": "Response at each command is mean of first three flag means of upstream minus downstream pressure minus mean control offset in recorded units. Cost one equal triplet. Split by command, keep repetitions together. No temporal independence. No use of intake-only experiment.",
+  "split": "Sort actions by SHA256 of wind42 plus decimal integer command. Last 20 immutable test. First 3 starting set. Others candidates. Acquire 12 distinct commands. Ties favor lowest wind42 digest. Quarter bins are 1-25, 26-50, 51-75, 76-100. Known commands only.",
+  "models": "Ridge predictors with intercept penalized, features 1,x,x^2, x=command/100. Unit prior precision. Observation variance 0.01 working value. Refit after each acquisition. No tuning. Alternative restriction excludes quadratic feature.",
+  "policy": "Uniform random 2000 permutations seed 42, maximum predictive variance, maximum minimum load distance, least represented quarter of load range, squared disagreement between quadratic and linear, and variance times squared fitted response. No calibrated orientation posterior. Actions cannot depend on unobserved outcomes.",
+  "estimand": "Test MSE equally per command at budgets 0 through 12. Normalized trapezoid area differences from random, variance minus diversity, conditional random Monte Carlo SE. Track discrepancies and predictive variance calibration. Lower error preferred. No hypothesis testing, margin, adaptive refits on test or device population inference."
+}

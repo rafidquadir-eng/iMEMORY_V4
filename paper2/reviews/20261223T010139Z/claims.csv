@@ -1,0 +1,2 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+Maximum possible nonzero command levels under documented rounding,evidence.json,support,unrounded,upper bound,deterministic,realized support unknown,supported
