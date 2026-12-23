@@ -1,0 +1,37 @@
+{
+  "source_revision": "453d77c3f42f80abed57ff791716e2e702135da6",
+  "protocol_revision": null,
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "R2 · Internal forecast lock",
+  "rerun": "set -eu\np=$PWD\ncd \"${NEW_PRIVATE_DIR:?}\"\n# inputs/hgnc.tsv as used in original panel. OLD contains original panel, fits and development test.\nfor stage in qualify split power; do python \"$p/src/lock_experiment.py\" \"$stage\" --old \"${OLD:?}\"; done",
+  "missing": {
+    "confirmation": {
+      "estimate": null,
+      "reason": "Independent custody and biological replication unavailable"
+    }
+  },
+  "evidence": {
+    "reserve": {
+      "status": "partial",
+      "analysis": "design",
+      "unit": "assignment",
+      "seed": 42,
+      "split": "three strata",
+      "comparator": "new panel",
+      "effect": 8587,
+      "direction": "held back",
+      "uncertainty": "enumeration",
+      "limitation": "shared release",
+      "output": "transfer_design.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261222T230648Z/CHECKPOINT.md",
+    "reviews/20261223T004644Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/lock_experiment.py": "e089ac61658f3706f73bdb9b9e7e0797be141b8d2c03a127a028375c4cca57ae"
+  }
+}
