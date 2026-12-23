@@ -1,4 +1,5 @@
 {
+  "sdy997_cycle": {"plan":"SDY997_FIRST_EXECUTION_AND_BLOCKER_RESOLUTION.md","initial":"reviews/20261223T063338Z/CHECKPOINT.md"},
   "completion_cycle": {"plan":"PAPER2_PHASES_1_4_COMPLETION_PLAN.md","audit":"reviews/20261223T004644Z/CHECKPOINT.md","registration":"reviews/20261223T005113Z/CHECKPOINT.md","forecast":"reviews/20261223T005802Z/CHECKPOINT.md","wind_registration":"reviews/20261223T010139Z/CHECKPOINT.md","extensions":"reviews/20261223T010553Z/CHECKPOINT.md","review":"reviews/20261223T011400Z/CHECKPOINT.md"},
   "phases_1_4": {"plan":"PHASES_1_4_EXECUTION_PLAN.md","registration":"reviews/20261222T230004Z/CHECKPOINT.md","benchmarks":"reviews/20261222T230648Z/CHECKPOINT.md","controls":"reviews/20261222T231138Z/CHECKPOINT.md","final":"reviews/20261222T231642Z/CHECKPOINT.md","extension":"reviews/20261222T232121Z/CHECKPOINT.md","amended_final":"reviews/20261222T232619Z/CHECKPOINT.md"},
   "project": "iMEMORY Paper 2",

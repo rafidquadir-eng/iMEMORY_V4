@@ -1,0 +1,3 @@
+claim,evidence,key,comparator,direction,uncertainty,limitation,verdict
+GSP selects false adjacencies under independence,evidence.json,GSP,5% target,above,one-sided exact upper with six-way adjustment,four Gaussian variables only,supported
+DCI selects false adjacencies under independence,evidence.json,DCI,5% target,above,one-sided exact upper with six-way adjustment,four Gaussian variables only,supported

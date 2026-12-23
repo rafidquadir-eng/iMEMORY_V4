@@ -1,0 +1,62 @@
+{
+  "source_revision": "31a682080ebc425ec0e254b837e8de23e6e37a68",
+  "protocol_revision": null,
+  "environment": "Python 3.12.3 CPU, results/paper2/versions.txt plus autograd 1.8.0, RDKit 2025.9.5, pyarrow 21.0.0, h5py 3.14.0",
+  "public_manifest": "a3dbecf9b8fa09965d7f903a451ec38877ae01356e5bfc2c0e683ae0938a1c33",
+  "scope": "S0–S2 · Source replay and prospective simulation lock",
+  "rerun": "export PYTHONHASHSEED=42 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\npython src/replay_wp.py 02 \"${OUT:?}/v4\" --v4-git \"$(git rev-parse --absolute-git-dir)\"\npython src/replay_wp.py 03 \"$OUT/causal\" --sachs-cache \"${SACHS_CACHE:?}\"\npython src/structural_checks.py results/paper2/gsp_edges.csv \"$OUT/stress\"\nfor bank in prior tune pilot; do python src/search_calibration.py \"$bank\" \"$OUT/$bank.csv\"; done\ncmp \"$OUT/prior.csv\" reviews/20261223T063338Z/prior.csv",
+  "missing": {
+    "renal": {
+      "estimate": null,
+      "reason": "unverified approvals and source package"
+    },
+    "gpu": {
+      "estimate": null,
+      "reason": "driver unresolved"
+    },
+    "audit": {
+      "estimate": null,
+      "reason": "prospective"
+    }
+  },
+  "evidence": {
+    "GSP": {
+      "status": "reproduced",
+      "analysis": "simulation",
+      "unit": "independent sample pair",
+      "seed": "887700–891699",
+      "split": "exposed null",
+      "comparator": "5% target",
+      "effect": 0.106,
+      "direction": "above",
+      "uncertainty": "one-sided exact upper with six-way adjustment",
+      "limitation": "four Gaussian variables only",
+      "output": "prior.csv",
+      "reviewer_verdict": "supported"
+    },
+    "DCI": {
+      "status": "reproduced",
+      "analysis": "simulation",
+      "unit": "independent sample pair",
+      "seed": "887700–891699",
+      "split": "exposed null",
+      "comparator": "5% target",
+      "effect": 0.06425,
+      "direction": "above",
+      "uncertainty": "one-sided exact upper with six-way adjustment",
+      "limitation": "four Gaussian variables only",
+      "output": "prior.csv",
+      "reviewer_verdict": "supported"
+    }
+  },
+  "supporting_checkpoints": [
+    "reviews/20261223T010553Z/CHECKPOINT.md",
+    "reviews/20261223T011400Z/CHECKPOINT.md"
+  ],
+  "modules": {
+    "src/ln_contracts.py": "4f11f4940055e67c166cd5fb4796639700d0ad673da6eb39eae1eeecda489f97",
+    "src/search_calibration.py": "753aaf986f8716f0542452885dbd1199cb676642380c4a5aa4f9d4191b92bae2",
+    "tests/test_ln_contracts.py": "803d09df3319208fbed33b117616fea9bb04d2ce0e3adda3ec67b5bc3101fe99",
+    "tests/test_search_calibration.py": "7ade6f06644eb0e13b4e037cb50108f6fc2da9c35f32a6fef4c426be4a42d82e"
+  }
+}

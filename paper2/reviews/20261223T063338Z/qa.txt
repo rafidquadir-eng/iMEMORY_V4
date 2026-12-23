@@ -1,0 +1,3 @@
+sha256sum --quiet -c BASELINE.sha256 passed
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -B src/run_cycle_checks.py with matched historical board. Raw discovery retains six board mismatch failures.
+74 current and 7 matched historical passed. Six known raw failures. 19 warnings including graph library deprecation. Base had 71 current, 18 warnings. 38 baseline files and 356 prior entries checked. No visual claims. Versions include scipy 1.16.3, causaldag 0.1a163, graphical-models 0.1a21, graphical-model-learning 0.1a8, conditional-independence 0.1a6.
